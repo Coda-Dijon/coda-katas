@@ -41,3 +41,20 @@ Iron Man a répondu à l'appel !
 Essaie aussi sans aucun argument : le programme ne doit rien afficher (ni planter).
 
 Comme pour l'épisode 0, pas de test automatique : vérifie en lançant le programme avec différents arguments.
+
+### Version Java
+
+Pièges spécifiques à Java : `args` ne contient **pas** le nom du programme. `args[0]` est donc directement le premier héros, et `args.length` le nombre de héros reçus.
+
+```java
+public static void main(String[] args)
+```
+
+#### Compiler et exécuter
+
+```bash
+cd episode01/java
+mvn test                                                 # exécute les tests unitaires
+mvn -q compile exec:java -Dexec.args="Thor Hulk 'Iron Man'"  # exécute le programme avec des arguments
+mvn -q compile exec:java                                 # sans argument : rien ne doit s'afficher
+```

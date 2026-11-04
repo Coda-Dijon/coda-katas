@@ -4,6 +4,8 @@
 
 Une série d'exercices en C pour découvrir à la fois l'algorithmique et le langage C, sur le thème des Avengers. Chaque épisode ajoute une notion, en réutilisant tout ce qui a déjà été vu.
 
+Chaque épisode existe en **C** (dossier `c/`) et en **Java** (dossier `java/`, tests avec JUnit et AssertJ, lancés avec `mvn test`). Les deux versions ont les mêmes tests : quand une notion C n'existe pas en Java (pointeurs, `'\0'`, `malloc`...), la section "Version Java" du README de l'épisode explique ce qui change.
+
 - [Episode 0 : Avengers, Assemble !](episode00/README.md)
 - [Episode 1 : L'Appel des Vengeurs](episode01/README.md)
 - [Episode 2 : Le Compteur du Tesseract](episode02/README.md)

@@ -32,3 +32,17 @@ make run    # exécute le programme
 make test   # exécute les tests unitaires
 make clean  # supprime les binaires
 ```
+
+### Version Java
+
+```java
+public static boolean isPrime(int n)
+```
+
+#### Compiler et exécuter
+
+```bash
+cd episode02bis/java
+mvn test                  # exécute les tests unitaires
+mvn -q compile exec:java  # exécute le programme
+```

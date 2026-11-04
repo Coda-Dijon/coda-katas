@@ -22,3 +22,29 @@ void swap(Avenger *a, Avenger *b) {
 ```c
 void sort_by_power(Avenger *team, int count);
 ```
+
+### Version Java
+
+Un tableau passé à une méthode Java n'est pas copié : la méthode modifie directement le tableau de l'appelant, c'est donc bien un tri **en place**. L'échange se fait avec les indices :
+
+```java
+private static void swap(Avenger[] team, int i, int j) {
+    Avenger tmp = team[i];
+    team[i] = team[j];
+    team[j] = tmp;
+}
+```
+
+Interdit : `Arrays.sort`, c'est justement ce que tu es en train d'écrire.
+
+```java
+public static void sortByPower(Avenger[] team)
+```
+
+#### Compiler et exécuter
+
+```bash
+cd episode07/java
+mvn test                  # exécute les tests unitaires
+mvn -q compile exec:java  # exécute le programme
+```

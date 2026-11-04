@@ -12,3 +12,21 @@ Ta mission : trouver l'Avenger ayant le plus haut niveau de puissance, et retour
 ```c
 const Avenger *strongest_avenger(const Avenger *team, int count);
 ```
+
+### Version Java
+
+En Java, on retourne directement l'objet `Avenger` (qui est déjà une référence, comme un pointeur), ou `null` si l'équipe est vide.
+
+```java
+public static Avenger strongestAvenger(Avenger[] team)
+```
+
+Bonus : réécris la méthode pour qu'elle retourne un `Optional<Avenger>` plutôt que `null`.
+
+#### Compiler et exécuter
+
+```bash
+cd episode04/java
+mvn test                  # exécute les tests unitaires
+mvn -q compile exec:java  # exécute le programme
+```

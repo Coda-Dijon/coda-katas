@@ -18,3 +18,21 @@ Ta mission : écrire dans `out` les noms de `names` sans doublon, **en conservan
 ```c
 int unique_avenger_names(const char **names, int count, const char **out);
 ```
+
+### Version Java
+
+**En Java, une méthode peut retourner une liste.** Plus besoin de l'astuce du tableau `out` : on crée une `ArrayList`, qui grandit toute seule à chaque `add`, et on la retourne.
+
+Interdit : `Set`, `stream().distinct()` et `list.contains(...)`. Écris la recherche toi-même (souviens-toi de l'épisode 3, et de `equals`).
+
+```java
+public static List<String> uniqueAvengerNames(String[] names)
+```
+
+#### Compiler et exécuter
+
+```bash
+cd episode10/java
+mvn test                  # exécute les tests unitaires
+mvn -q compile exec:java  # exécute le programme
+```

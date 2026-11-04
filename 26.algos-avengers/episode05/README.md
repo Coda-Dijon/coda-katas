@@ -11,3 +11,19 @@ Ta mission : calculer la puissance moyenne de l'équipe.
 ```c
 double average_power(const Avenger *team, int count);
 ```
+
+### Version Java
+
+Piège spécifique à Java (et au C !) : la division de deux `int` donne un `int`. `26000 / 3` vaut `8666`, pas `8666.67`. Il faut convertir en `double` avant de diviser.
+
+```java
+public static double averagePower(Avenger[] team)
+```
+
+#### Compiler et exécuter
+
+```bash
+cd episode05/java
+mvn test                  # exécute les tests unitaires
+mvn -q compile exec:java  # exécute le programme
+```

@@ -18,3 +18,21 @@ Ta mission : compléter `crack_doom_password`. Pour chaque longueur de suffixe d
 ```c
 CrackResult crack_doom_password(const char *prefix, int max_suffix_length);
 ```
+
+### Version Java
+
+`DoomHash` (fourni) contient `doomHash`, `matchesDoomRules` et `DOOM_PASSWORD_HASH`. Java n'a pas d'entier non signé : le hash est un `int`, mais les bits calculés sont exactement les mêmes qu'en C.
+
+Le compteur en base `k` se représente bien avec un `int[] digits` (un "chiffre" par caractère du suffixe), et un `StringBuilder` permet de construire chaque candidat.
+
+```java
+public static CrackResult crackDoomPassword(String prefix, int maxSuffixLength)
+```
+
+#### Compiler et exécuter
+
+```bash
+cd episode15/java
+mvn test                  # exécute les tests unitaires
+mvn -q compile exec:java  # exécute le programme
+```

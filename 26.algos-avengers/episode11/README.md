@@ -13,3 +13,23 @@ Ta mission : remplir `out_names` avec les noms distincts (dans l'ordre d'apparit
 ```c
 int census(const char **names, int count, const char **out_names, int *out_counts);
 ```
+
+### Version Java
+
+En Java, plutôt que deux tableaux parallèles, on **regroupe** le nom et son compteur dans un même objet : le `record HeroCount(String name, int count)` fourni. La méthode retourne une liste de `HeroCount`.
+
+Un `record` ne se modifie pas : pour incrémenter un compteur, on remplace l'élément de la liste (`counts.set(i, new HeroCount(name, count + 1))`).
+
+Interdit : `Map`. Bonus : refais l'exercice avec une `LinkedHashMap` et compare les deux versions.
+
+```java
+public static List<HeroCount> census(String[] names)
+```
+
+#### Compiler et exécuter
+
+```bash
+cd episode11/java
+mvn test                  # exécute les tests unitaires
+mvn -q compile exec:java  # exécute le programme
+```

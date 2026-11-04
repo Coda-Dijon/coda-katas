@@ -12,3 +12,17 @@ Ta mission : compter combien de membres de l'équipe dépassent strictement un s
 ```c
 int count_above_threshold(const Avenger *team, int count, int threshold);
 ```
+
+### Version Java
+
+```java
+public static int countAboveThreshold(Avenger[] team, int threshold)
+```
+
+#### Compiler et exécuter
+
+```bash
+cd episode06/java
+mvn test                  # exécute les tests unitaires
+mvn -q compile exec:java  # exécute le programme
+```

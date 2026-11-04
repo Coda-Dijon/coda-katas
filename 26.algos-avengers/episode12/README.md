@@ -11,3 +11,21 @@ Ta mission : écrire dans `out` les `n` premiers termes de cette suite (`0, 1, 1
 ```c
 void pym_sequence(int n, long *out);
 ```
+
+### Version Java
+
+En Java, un tableau peut être créé avec une taille connue seulement à l'exécution (`new long[n]`) : la méthode crée le tableau et le retourne, plus besoin de `out`.
+
+```java
+public static long[] pymSequence(int n)
+```
+
+Bonus : pourquoi un `long` et pas un `int` ? Essaie avec `n = 50`.
+
+#### Compiler et exécuter
+
+```bash
+cd episode12/java
+mvn test                  # exécute les tests unitaires
+mvn -q compile exec:java  # exécute le programme
+```

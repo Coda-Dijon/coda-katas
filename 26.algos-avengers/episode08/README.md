@@ -21,3 +21,21 @@ Ta mission : transformer un nom **en place** (directement dans le tableau reçu)
 ```c
 void to_war_cry(char *name);
 ```
+
+### Version Java
+
+En Java, une `String` est **immuable** : on ne peut pas la modifier en place. Pour garder l'esprit de l'exercice, la méthode reçoit donc un tableau de caractères (`char[]`), qu'on obtient avec `"Iron Man".toCharArray()`. Pas de `'\0'` final en Java : la boucle s'arrête à `name.length`. `Character.toUpperCase` convertit un caractère en majuscule.
+
+Interdit : `String.toUpperCase()`.
+
+```java
+public static void toWarCry(char[] name)
+```
+
+#### Compiler et exécuter
+
+```bash
+cd episode08/java
+mvn test                  # exécute les tests unitaires
+mvn -q compile exec:java  # exécute le programme
+```

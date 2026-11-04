@@ -14,3 +14,21 @@ Il te faut d'abord connaître la longueur de la chaîne — `strlen` (de `<strin
 ```c
 void reverse_message(char *message);
 ```
+
+### Version Java
+
+Comme pour l'épisode 8, la chaîne est un `char[]` modifiable en place. Sa longueur est `message.length` (pas besoin de `strlen`).
+
+Interdit : `StringBuilder.reverse()`.
+
+```java
+public static void reverseMessage(char[] message)
+```
+
+#### Compiler et exécuter
+
+```bash
+cd episode09/java
+mvn test                  # exécute les tests unitaires
+mvn -q compile exec:java  # exécute le programme
+```
