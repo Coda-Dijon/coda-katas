@@ -1,0 +1,91 @@
+26.algos-avengers/episode12/c/Makefile
+  s_be447834588dcf::t_916f598cdfd2a0 1-28
+26.algos-avengers/episode04/README.md
+  s_be447834588dcf::t_8341c8b815089e 16-35
+26.algos-avengers/episode13/c/Makefile
+  s_be447834588dcf::t_916f598cdfd2a0 1-28
+.gitignore
+  s_df948254553c41::t_7efcf1d0b32c68 56-63
+26.algos-avengers/episode05/README.md
+  s_be447834588dcf::t_8341c8b815089e 15-34
+26.algos-avengers/episode08/README.md
+  s_be447834588dcf::t_8341c8b815089e 25-44
+26.algos-avengers/episode07/c/Makefile
+  s_be447834588dcf::t_916f598cdfd2a0 1-28
+26.algos-avengers/episode01/c/Makefile
+  s_be447834588dcf::t_916f598cdfd2a0 1-19
+26.algos-avengers/episode02/c/Makefile
+  s_be447834588dcf::t_916f598cdfd2a0 1-28
+26.algos-avengers/episode01/README.md
+  s_be447834588dcf::t_906f7353dd62a9 34-42
+26.algos-avengers/episode06/README.md
+  s_be447834588dcf::t_8341c8b815089e 16-35
+26.algos-avengers/episode07/README.md
+  s_be447834588dcf::t_8341c8b815089e 26-45
+26.algos-avengers/episode14/README.md
+  s_be447834588dcf::t_8341c8b815089e 31-50
+26.algos-avengers/episode10/c/Makefile
+  s_be447834588dcf::t_916f598cdfd2a0 1-28
+26.algos-avengers/episode05/c/Makefile
+  s_be447834588dcf::t_916f598cdfd2a0 1-28
+26.algos-avengers/episode00/c/Makefile
+  s_be447834588dcf::t_916f598cdfd2a0 1-19
+26.algos-avengers/episode03/c/Makefile
+  s_be447834588dcf::t_916f598cdfd2a0 1-28
+26.algos-avengers/episode13/README.md
+  s_be447834588dcf::t_8341c8b815089e 21-40
+26.algos-avengers/episode11/c/Makefile
+  s_be447834588dcf::t_916f598cdfd2a0 1-28
+26.algos-avengers/episode11/README.md
+  s_be447834588dcf::t_8341c8b815089e 17-36
+26.algos-avengers/episode06/c/Makefile
+  s_be447834588dcf::t_916f598cdfd2a0 1-28
+26.algos-avengers/episode03/README.md
+  s_be447834588dcf::t_8341c8b815089e 16-35
+26.algos-avengers/episode09/c/Makefile
+  s_be447834588dcf::t_916f598cdfd2a0 1-28
+26.algos-avengers/episode04/c/Makefile
+  s_be447834588dcf::t_916f598cdfd2a0 1-28
+26.algos-avengers/episode09/README.md
+  s_be447834588dcf::t_8341c8b815089e 18-37
+26.algos-avengers/episode12/README.md
+  s_be447834588dcf::t_8341c8b815089e 15-34
+26.algos-avengers/episode15/c/Makefile
+  s_be447834588dcf::t_916f598cdfd2a0 1-28
+26.algos-avengers/episode10/README.md
+  s_be447834588dcf::t_8341c8b815089e 22-41
+26.algos-avengers/episode08/c/Makefile
+  s_be447834588dcf::t_916f598cdfd2a0 1-28
+26.algos-avengers/episode15/README.md
+  s_be447834588dcf::t_8341c8b815089e 22-41
+26.algos-avengers/episode00/README.md
+  s_be447834588dcf::t_906f7353dd62a9 25-33
+26.algos-avengers/episode02/README.md
+  s_be447834588dcf::t_8341c8b815089e 15-34
+26.algos-avengers/episode14/c/Makefile
+  s_be447834588dcf::t_916f598cdfd2a0 1-28
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b330d3041fa12ec350ec8aad1cf0c9d57321ac0d",
+  "prompts": {},
+  "sessions": {
+    "s_be447834588dcf": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "46c0835f-aa48-4b53-963a-a30bafe74443",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Yoan Thirion <yoan.thirion@gmail.com>"
+    },
+    "s_df948254553c41": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "8f0b21e4-4f70-423b-b9a0-3d25fcb5ae5a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Yoan Thirion <yoan.thirion@gmail.com>"
+    }
+  }
+}
