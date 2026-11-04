@@ -28,6 +28,26 @@ void repair_stack_push(RepairStack *stack, const char *suit_name);
 const char *repair_stack_pop(RepairStack *stack);
 ```
 
+### Compiler et exécuter
+
+```bash
+cd episode14/c
+cmake -B build
+cmake --build build
+./build/bin/repairStack
+./build/bin/repairStack_tests
+```
+
+Ou avec `make` :
+
+```bash
+cd episode14/c
+make        # compile le programme et les tests
+make run    # exécute le programme
+make test   # exécute les tests unitaires
+make clean  # supprime les binaires
+```
+
 ### Version Java
 
 **Pas de `malloc` ni de `free` en Java.** `new RepairStack()` réserve la mémoire, et le *ramasse-miettes* (garbage collector) la libère tout seul quand plus personne n'utilise la pile. Pas besoin de `create` ni de `destroy` : le constructeur remplace `create`, et `destroy` disparaît.

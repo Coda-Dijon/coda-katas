@@ -13,6 +13,26 @@ Ta mission : vérifier si un nom donné figure dans l'équipe.
 bool is_avenger_present(const Avenger *team, int count, const char *name);
 ```
 
+### Compiler et exécuter
+
+```bash
+cd episode03/c
+cmake -B build
+cmake --build build
+./build/bin/avengersScanner
+./build/bin/avengersScanner_tests
+```
+
+Ou avec `make` :
+
+```bash
+cd episode03/c
+make        # compile le programme et les tests
+make run    # exécute le programme
+make test   # exécute les tests unitaires
+make clean  # supprime les binaires
+```
+
 ### Version Java
 
 Piège spécifique à Java : on compare deux chaînes avec `equals`, **jamais** avec `==` (l'équivalent de `strcmp` en C). `==` compare les adresses en mémoire, pas le contenu : deux chaînes identiques peuvent être deux objets différents. Un test supplémentaire (`compares_names_by_content_not_by_reference`) vérifie justement ce cas.

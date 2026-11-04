@@ -12,6 +12,26 @@ Ta mission : calculer la puissance moyenne de l'équipe.
 double average_power(const Avenger *team, int count);
 ```
 
+### Compiler et exécuter
+
+```bash
+cd episode05/c
+cmake -B build
+cmake --build build
+./build/bin/averagePower
+./build/bin/averagePower_tests
+```
+
+Ou avec `make` :
+
+```bash
+cd episode05/c
+make        # compile le programme et les tests
+make run    # exécute le programme
+make test   # exécute les tests unitaires
+make clean  # supprime les binaires
+```
+
 ### Version Java
 
 Piège spécifique à Java (et au C !) : la division de deux `int` donne un `int`. `26000 / 3` vaut `8666`, pas `8666.67`. Il faut convertir en `double` avant de diviser.

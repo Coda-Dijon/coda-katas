@@ -22,6 +22,15 @@ cmake --build build
 ./build/bin/avengersAssemble
 ```
 
+Ou avec `make` :
+
+```bash
+cd episode00/c
+make        # compile le programme
+make run    # exécute le programme
+make clean  # supprime le binaire
+```
+
 Il n'y a pas de test automatique ici : la vérification, c'est toi qui la fais, en lisant la sortie du programme.
 
 ### Version Java

@@ -19,6 +19,26 @@ Ta mission : écrire dans `out` les noms de `names` sans doublon, **en conservan
 int unique_avenger_names(const char **names, int count, const char **out);
 ```
 
+### Compiler et exécuter
+
+```bash
+cd episode10/c
+cmake -B build
+cmake --build build
+./build/bin/avengersUniqueness
+./build/bin/avengersUniqueness_tests
+```
+
+Ou avec `make` :
+
+```bash
+cd episode10/c
+make        # compile le programme et les tests
+make run    # exécute le programme
+make test   # exécute les tests unitaires
+make clean  # supprime les binaires
+```
+
 ### Version Java
 
 **En Java, une méthode peut retourner une liste.** Plus besoin de l'astuce du tableau `out` : on crée une `ArrayList`, qui grandit toute seule à chaque `add`, et on la retourne.

@@ -18,6 +18,26 @@ Ta mission : écrire `is_palindrome` en utilisant la récursivité, en ignorant 
 bool is_palindrome(const char *text);
 ```
 
+### Compiler et exécuter
+
+```bash
+cd episode13/c
+cmake -B build
+cmake --build build
+./build/bin/lokiCode
+./build/bin/lokiCode_tests
+```
+
+Ou avec `make` :
+
+```bash
+cd episode13/c
+make        # compile le programme et les tests
+make run    # exécute le programme
+make test   # exécute les tests unitaires
+make clean  # supprime les binaires
+```
+
 ### Version Java
 
 Couper le premier et le dernier caractère d'une `String` crée une nouvelle chaîne à chaque appel. Plus simple : une méthode récursive privée qui travaille sur deux indices, `left` et `right`, qui se rapprochent à chaque appel. `text.charAt(i)` donne un caractère, `Character.toLowerCase` le met en minuscule.

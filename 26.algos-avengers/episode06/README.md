@@ -13,6 +13,26 @@ Ta mission : compter combien de membres de l'équipe dépassent strictement un s
 int count_above_threshold(const Avenger *team, int count, int threshold);
 ```
 
+### Compiler et exécuter
+
+```bash
+cd episode06/c
+cmake -B build
+cmake --build build
+./build/bin/alertThreshold
+./build/bin/alertThreshold_tests
+```
+
+Ou avec `make` :
+
+```bash
+cd episode06/c
+make        # compile le programme et les tests
+make run    # exécute le programme
+make test   # exécute les tests unitaires
+make clean  # supprime les binaires
+```
+
 ### Version Java
 
 ```java

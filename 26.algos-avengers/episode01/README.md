@@ -31,6 +31,15 @@ cmake --build build
 ./build/bin/avengersCall Thor Hulk "Iron Man"
 ```
 
+Ou avec `make` (les arguments passent par la variable `ARGS`) :
+
+```bash
+cd episode01/c
+make                                   # compile le programme
+make run ARGS='Thor Hulk "Iron Man"'   # exécute le programme avec des arguments
+make clean                             # supprime le binaire
+```
+
 Sortie attendue :
 ```
 Thor a répondu à l'appel !

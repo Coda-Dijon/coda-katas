@@ -19,6 +19,26 @@ Ta mission : compléter `crack_doom_password`. Pour chaque longueur de suffixe d
 CrackResult crack_doom_password(const char *prefix, int max_suffix_length);
 ```
 
+### Compiler et exécuter
+
+```bash
+cd episode15/c
+cmake -B build
+cmake --build build
+./build/bin/doomMainframe
+./build/bin/doomMainframe_tests
+```
+
+Ou avec `make` :
+
+```bash
+cd episode15/c
+make        # compile le programme et les tests
+make run    # exécute le programme
+make test   # exécute les tests unitaires
+make clean  # supprime les binaires
+```
+
 ### Version Java
 
 `DoomHash` (fourni) contient `doomHash`, `matchesDoomRules` et `DOOM_PASSWORD_HASH`. Java n'a pas d'entier non signé : le hash est un `int`, mais les bits calculés sont exactement les mêmes qu'en C.

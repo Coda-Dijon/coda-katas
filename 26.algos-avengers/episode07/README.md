@@ -23,6 +23,26 @@ void swap(Avenger *a, Avenger *b) {
 void sort_by_power(Avenger *team, int count);
 ```
 
+### Compiler et exécuter
+
+```bash
+cd episode07/c
+cmake -B build
+cmake --build build
+./build/bin/avengersRanking
+./build/bin/avengersRanking_tests
+```
+
+Ou avec `make` :
+
+```bash
+cd episode07/c
+make        # compile le programme et les tests
+make run    # exécute le programme
+make test   # exécute les tests unitaires
+make clean  # supprime les binaires
+```
+
 ### Version Java
 
 Un tableau passé à une méthode Java n'est pas copié : la méthode modifie directement le tableau de l'appelant, c'est donc bien un tri **en place**. L'échange se fait avec les indices :

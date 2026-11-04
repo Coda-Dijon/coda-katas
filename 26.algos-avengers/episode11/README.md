@@ -14,6 +14,26 @@ Ta mission : remplir `out_names` avec les noms distincts (dans l'ordre d'apparit
 int census(const char **names, int count, const char **out_names, int *out_counts);
 ```
 
+### Compiler et exécuter
+
+```bash
+cd episode11/c
+cmake -B build
+cmake --build build
+./build/bin/avengersCensus
+./build/bin/avengersCensus_tests
+```
+
+Ou avec `make` :
+
+```bash
+cd episode11/c
+make        # compile le programme et les tests
+make run    # exécute le programme
+make test   # exécute les tests unitaires
+make clean  # supprime les binaires
+```
+
 ### Version Java
 
 En Java, plutôt que deux tableaux parallèles, on **regroupe** le nom et son compteur dans un même objet : le `record HeroCount(String name, int count)` fourni. La méthode retourne une liste de `HeroCount`.

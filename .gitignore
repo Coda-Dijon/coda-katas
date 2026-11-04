@@ -53,4 +53,11 @@ obj/
 target/
 
 # C
-build/
+build/cmake-build-*/
+
+# Avengers C : on ne versionne que les sources (pas les binaires compilés à la main, ex : cc main.c -o main)
+26.algos-avengers/*/c/*
+!26.algos-avengers/*/c/*.c
+!26.algos-avengers/*/c/*.h
+!26.algos-avengers/*/c/CMakeLists.txt
+!26.algos-avengers/*/c/Makefile

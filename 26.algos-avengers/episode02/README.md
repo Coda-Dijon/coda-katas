@@ -12,6 +12,26 @@ Ta mission : calculer l'énergie totale de l'équipe.
 int total_tesseract_energy(const Avenger *team, int count);
 ```
 
+### Compiler et exécuter
+
+```bash
+cd episode02/c
+cmake -B build
+cmake --build build
+./build/bin/tesseractEnergy
+./build/bin/tesseractEnergy_tests
+```
+
+Ou avec `make` :
+
+```bash
+cd episode02/c
+make        # compile le programme et les tests
+make run    # exécute le programme
+make test   # exécute les tests unitaires
+make clean  # supprime les binaires
+```
+
 ### Version Java
 
 Un tableau Java connaît sa propre taille : `team.length`. Plus besoin du paramètre `count`. Une équipe vide est un tableau de taille 0 (`new Avenger[0]`), pas `null`.

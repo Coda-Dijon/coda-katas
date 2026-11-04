@@ -12,6 +12,26 @@ Ta mission : écrire dans `out` les `n` premiers termes de cette suite (`0, 1, 1
 void pym_sequence(int n, long *out);
 ```
 
+### Compiler et exécuter
+
+```bash
+cd episode12/c
+cmake -B build
+cmake --build build
+./build/bin/pymSequence
+./build/bin/pymSequence_tests
+```
+
+Ou avec `make` :
+
+```bash
+cd episode12/c
+make        # compile le programme et les tests
+make run    # exécute le programme
+make test   # exécute les tests unitaires
+make clean  # supprime les binaires
+```
+
 ### Version Java
 
 En Java, un tableau peut être créé avec une taille connue seulement à l'exécution (`new long[n]`) : la méthode crée le tableau et le retourne, plus besoin de `out`.
