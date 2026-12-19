@@ -68,3 +68,33 @@ cd episode07/java
 mvn test                  # exécute les tests unitaires
 mvn -q compile exec:java  # exécute le programme
 ```
+
+### Version PHP
+
+Piège spécifique à PHP : un tableau passé à une fonction est **copié** (contrairement à Java). Pour trier le tableau de l'appelant **en place**, le paramètre est passé **par référence** avec `&` : `array &$team`. Essaie de retirer le `&` et relance les tests pour voir la différence.
+
+L'échange se fait avec les indices, sur un tableau lui aussi passé par référence :
+
+```php
+private static function swap(array &$team, int $i, int $j): void
+{
+    $tmp = $team[$i];
+    $team[$i] = $team[$j];
+    $team[$j] = $tmp;
+}
+```
+
+Interdit : `sort`, `usort` et leurs cousins, c'est justement ce que tu es en train d'écrire.
+
+```php
+public static function sortByPower(array &$team): void
+```
+
+#### Lancer les tests
+
+```bash
+cd episode07/php
+composer install   # une seule fois : installe Pest (le framework de tests)
+composer test      # exécute les tests unitaires
+php main.php       # exécute le programme
+```

@@ -67,3 +67,23 @@ mvn test                                                 # exécute les tests un
 mvn -q compile exec:java -Dexec.args="Thor Hulk 'Iron Man'"  # exécute le programme avec des arguments
 mvn -q compile exec:java                                 # sans argument : rien ne doit s'afficher
 ```
+
+### Version PHP
+
+Comme en C (et contrairement à Java), `$argv[0]` contient le **nom du script** (`main.php`). Le premier héros est donc `$argv[1]`, et `count($argv)` joue le rôle de `argc`.
+
+Dans une chaîne entre guillemets doubles, PHP remplace les variables par leur valeur : `"{$argv[1]} a répondu à l'appel !"`.
+
+```php
+public static function main(array $argv): void
+```
+
+#### Lancer les tests
+
+```bash
+cd episode01/php
+composer install   # une seule fois : installe Pest (le framework de tests)
+composer test      # exécute les tests unitaires
+php main.php Thor Hulk 'Iron Man'  # exécute le programme avec des arguments
+php main.php       # sans argument : rien ne doit s'afficher
+```

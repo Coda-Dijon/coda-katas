@@ -50,3 +50,20 @@ cd episode04/java
 mvn test                  # exécute les tests unitaires
 mvn -q compile exec:java  # exécute le programme
 ```
+
+### Version PHP
+
+En PHP, on retourne directement l'objet `Avenger` (un objet est manipulé par référence, comme un pointeur), ou `null` si l'équipe est vide. Le `?` devant le type de retour (`?Avenger`) indique que la méthode peut retourner `null`.
+
+```php
+public static function strongestAvenger(array $team): ?Avenger
+```
+
+#### Lancer les tests
+
+```bash
+cd episode04/php
+composer install   # une seule fois : installe Pest (le framework de tests)
+composer test      # exécute les tests unitaires
+php main.php       # exécute le programme
+```

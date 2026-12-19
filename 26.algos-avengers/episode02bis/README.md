@@ -46,3 +46,20 @@ cd episode02bis/java
 mvn test                  # exécute les tests unitaires
 mvn -q compile exec:java  # exécute le programme
 ```
+
+### Version PHP
+
+Piège spécifique à PHP : compare avec `===` (`$n % $i === 0`). Avec `==`, PHP convertit les types avant de comparer, ce qui réserve des surprises dans les épisodes suivants.
+
+```php
+public static function isPrime(int $n): bool
+```
+
+#### Lancer les tests
+
+```bash
+cd episode02bis/php
+composer install   # une seule fois : installe Pest (le framework de tests)
+composer test      # exécute les tests unitaires
+php main.php       # exécute le programme
+```

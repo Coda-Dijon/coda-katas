@@ -49,3 +49,22 @@ cd episode12/java
 mvn test                  # exécute les tests unitaires
 mvn -q compile exec:java  # exécute le programme
 ```
+
+### Version PHP
+
+En PHP, un tableau grandit tout seul (`$sequence[] = $term;`) : la méthode crée le tableau et le retourne, plus besoin de `out`.
+
+Bonus : un `int` PHP fait 64 bits, comme un `long` Java. Que se passe-t-il avec `n = 100` ? Regarde le type des derniers termes avec `var_dump`.
+
+```php
+public static function pymSequence(int $n): array
+```
+
+#### Lancer les tests
+
+```bash
+cd episode12/php
+composer install   # une seule fois : installe Pest (le framework de tests)
+composer test      # exécute les tests unitaires
+php main.php       # exécute le programme
+```

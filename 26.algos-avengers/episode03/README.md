@@ -48,3 +48,20 @@ cd episode03/java
 mvn test                  # exécute les tests unitaires
 mvn -q compile exec:java  # exécute le programme
 ```
+
+### Version PHP
+
+En PHP, `==` sur deux chaînes compare bien le contenu (pas besoin de `strcmp`)... mais avec des **conversions** : si les deux chaînes ressemblent à des nombres, PHP les compare comme des nombres. `"1e3" == "1000"` vaut `true` ! Utilise toujours `===` (égalité stricte). Un test supplémentaire (`compares names strictly`) vérifie justement ce cas.
+
+```php
+public static function isAvengerPresent(array $team, string $name): bool
+```
+
+#### Lancer les tests
+
+```bash
+cd episode03/php
+composer install   # une seule fois : installe Pest (le framework de tests)
+composer test      # exécute les tests unitaires
+php main.php       # exécute le programme
+```

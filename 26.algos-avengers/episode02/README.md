@@ -47,3 +47,20 @@ cd episode02/java
 mvn test                  # exécute les tests unitaires
 mvn -q compile exec:java  # exécute le programme
 ```
+
+### Version PHP
+
+Un tableau PHP connaît sa propre taille : `count($team)`. Plus besoin du paramètre `count`. Une équipe vide est un tableau vide (`[]`). Chaque `Avenger` (fourni) a deux propriétés publiques : `$avenger->name` et `$avenger->power`.
+
+```php
+public static function totalTesseractEnergy(array $team): int
+```
+
+#### Lancer les tests
+
+```bash
+cd episode02/php
+composer install   # une seule fois : installe Pest (le framework de tests)
+composer test      # exécute les tests unitaires
+php main.php       # exécute le programme
+```

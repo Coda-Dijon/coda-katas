@@ -53,3 +53,24 @@ cd episode11/java
 mvn test                  # exécute les tests unitaires
 mvn -q compile exec:java  # exécute le programme
 ```
+
+### Version PHP
+
+En PHP, plutôt que deux tableaux parallèles, on **regroupe** le nom et son compteur dans un même objet : la classe `HeroCount` fournie (`$heroCount->name`, `$heroCount->count`). La méthode retourne un tableau de `HeroCount`.
+
+`HeroCount` est `readonly` : pour incrémenter un compteur, on remplace l'élément du tableau (`$counts[$i] = new HeroCount($name, $count + 1);`).
+
+Interdit : `array_count_values` et les tableaux associatifs (`$counts['Thor']`). Bonus : refais l'exercice avec un tableau associatif `nom => compteur` et compare les deux versions.
+
+```php
+public static function census(array $names): array
+```
+
+#### Lancer les tests
+
+```bash
+cd episode11/php
+composer install   # une seule fois : installe Pest (le framework de tests)
+composer test      # exécute les tests unitaires
+php main.php       # exécute le programme
+```

@@ -56,3 +56,22 @@ cd episode15/java
 mvn test                  # exécute les tests unitaires
 mvn -q compile exec:java  # exécute le programme
 ```
+
+### Version PHP
+
+`DoomHash` (fourni) contient `doomHash`, `matchesDoomRules` et `DOOM_PASSWORD_HASH`. Un `int` PHP fait 64 bits : le hash est ramené sur 32 bits avec `& 0xFFFFFFFF`, ce qui donne exactement les mêmes bits qu'en C.
+
+Une chaîne se construit par concaténation (`$prefix . $suffix`), `self::ALPHABET[$i]` donne le `i`-ème caractère de l'alphabet, et `intdiv` fait une division entière (utile pour compter en base `k`).
+
+```php
+public static function crackDoomPassword(string $prefix, int $maxSuffixLength): CrackResult
+```
+
+#### Lancer les tests
+
+```bash
+cd episode15/php
+composer install   # une seule fois : installe Pest (le framework de tests)
+composer test      # exécute les tests unitaires
+php main.php       # exécute le programme
+```

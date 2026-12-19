@@ -56,3 +56,28 @@ cd episode00/java
 mvn test                  # exécute les tests unitaires
 mvn -q compile exec:java  # exécute le programme
 ```
+
+### Version PHP
+
+En PHP, le programme est la méthode `main` de la classe `AvengersAssemble`, appelée par `main.php`. L'affichage se fait avec `echo`, qui n'ajoute **pas** de retour à la ligne : il faut l'écrire toi-même (`"\n"`, entre guillemets doubles).
+
+Comme en Java, un test est fourni : il exécute ton programme et vérifie ce qu'il affiche.
+
+```php
+class AvengersAssemble
+{
+    public static function main(): void
+    {
+        // TODO: afficher "Avengers, assemble !"
+    }
+}
+```
+
+#### Lancer les tests
+
+```bash
+cd episode00/php
+composer install   # une seule fois : installe Pest (le framework de tests)
+composer test      # exécute les tests unitaires
+php main.php       # exécute le programme
+```

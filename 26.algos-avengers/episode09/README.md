@@ -52,3 +52,22 @@ cd episode09/java
 mvn test                  # exécute les tests unitaires
 mvn -q compile exec:java  # exécute le programme
 ```
+
+### Version PHP
+
+Comme pour l'épisode 8, la chaîne est passée par référence et modifiée en place. Sa longueur est `strlen($message)`.
+
+Interdit : `strrev`.
+
+```php
+public static function reverseMessage(string &$message): void
+```
+
+#### Lancer les tests
+
+```bash
+cd episode09/php
+composer install   # une seule fois : installe Pest (le framework de tests)
+composer test      # exécute les tests unitaires
+php main.php       # exécute le programme
+```

@@ -46,3 +46,18 @@ cd episode06/java
 mvn test                  # exécute les tests unitaires
 mvn -q compile exec:java  # exécute le programme
 ```
+
+### Version PHP
+
+```php
+public static function countAboveThreshold(array $team, int $threshold): int
+```
+
+#### Lancer les tests
+
+```bash
+cd episode06/php
+composer install   # une seule fois : installe Pest (le framework de tests)
+composer test      # exécute les tests unitaires
+php main.php       # exécute le programme
+```

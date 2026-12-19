@@ -11,3 +11,19 @@ const galaxy: Planet = {
     ]
 }
 ```
+
+### Version PHP
+
+Compare les noms avec `===` (égalité stricte), pas avec `==`.
+
+```php
+public static function findPlanet(Planet $root, string $target): bool
+```
+
+#### Lancer les tests
+
+```bash
+cd episode02/php
+composer install   # une seule fois : installe Pest (le framework de tests)
+composer test      # exécute les tests unitaires
+```

@@ -53,3 +53,20 @@ cd episode13/java
 mvn test                  # exécute les tests unitaires
 mvn -q compile exec:java  # exécute le programme
 ```
+
+### Version PHP
+
+Couper le premier et le dernier caractère d'une chaîne (`substr`) crée une nouvelle chaîne à chaque appel. Plus simple : une méthode récursive privée qui travaille sur deux indices, `$left` et `$right`, qui se rapprochent à chaque appel. `$text[$i]` donne un caractère, `strtolower` le met en minuscule.
+
+```php
+public static function isPalindrome(string $text): bool
+```
+
+#### Lancer les tests
+
+```bash
+cd episode13/php
+composer install   # une seule fois : installe Pest (le framework de tests)
+composer test      # exécute les tests unitaires
+php main.php       # exécute le programme
+```

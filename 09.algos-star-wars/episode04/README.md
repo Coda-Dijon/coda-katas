@@ -8,3 +8,19 @@ export function uniqueJediNames(names: string[]): string[] {
     return [];
 }
 ```
+
+### Version PHP
+
+Piège spécifique à PHP : un tableau PHP garde ses clés. Si tu retires des éléments, `['Luke', 'Yoda', 'Obi-Wan']` peut devenir `[0 => 'Luke', 1 => 'Yoda', 3 => 'Obi-Wan']`, qui n'est **pas** égal à la liste attendue. `array_values` renumérote les clés à partir de 0.
+
+```php
+public static function uniqueJediNames(array $names): array
+```
+
+#### Lancer les tests
+
+```bash
+cd episode04/php
+composer install   # une seule fois : installe Pest (le framework de tests)
+composer test      # exécute les tests unitaires
+```

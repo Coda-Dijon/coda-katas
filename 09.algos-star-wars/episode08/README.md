@@ -25,3 +25,19 @@ export function droidTransmission(n: number): string {
     return "";
 }
 ```
+
+### Version PHP
+
+En PHP, on concatène deux chaînes avec `.` (et pas `+`) : `$result .= $count . $digit;`.
+
+```php
+public static function droidTransmission(int $n): string
+```
+
+#### Lancer les tests
+
+```bash
+cd episode08/php
+composer install   # une seule fois : installe Pest (le framework de tests)
+composer test      # exécute les tests unitaires
+```

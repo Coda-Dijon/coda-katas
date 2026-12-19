@@ -15,3 +15,20 @@ pop()
 ```
 
 Si on appelle `pop` sur une pile vide elle doit retourner `undefined`.
+
+### Version PHP
+
+En PHP, si on appelle `pop` sur une pile vide, elle doit retourner `null`. La classe `DroidStack` est fournie : à toi de choisir comment stocker les droïdes à l'intérieur.
+
+```php
+public function push(mixed $droid): void
+public function pop(): mixed
+```
+
+#### Lancer les tests
+
+```bash
+cd episode03/php
+composer install   # une seule fois : installe Pest (le framework de tests)
+composer test      # exécute les tests unitaires
+```

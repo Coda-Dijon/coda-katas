@@ -47,3 +47,20 @@ cd episode05/java
 mvn test                  # exécute les tests unitaires
 mvn -q compile exec:java  # exécute le programme
 ```
+
+### Version PHP
+
+En PHP, `/` ne fait **jamais** de division entière : `26000 / 3` vaut bien `8666.666...` (pour une division entière, il faut `intdiv`). Le vrai piège ici, c'est l'équipe vide : diviser par `0` lève une `DivisionByZeroError`.
+
+```php
+public static function averagePower(array $team): float
+```
+
+#### Lancer les tests
+
+```bash
+cd episode05/php
+composer install   # une seule fois : installe Pest (le framework de tests)
+composer test      # exécute les tests unitaires
+php main.php       # exécute le programme
+```
