@@ -6,6 +6,6 @@ class AvengersAssemble
 {
     public static function main(): void
     {
-        // TODO: afficher "Avengers, assemble !"
+        echo "Avengers, assemble !\n";
     }
 }

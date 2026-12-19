@@ -11,6 +11,15 @@ class StrongestAvenger
      */
     public static function strongestAvenger(array $team): ?Avenger
     {
-        return null;
+        if (count($team) === 0) {
+            return null;
+        }
+        $strongest = $team[0];
+        for ($i = 1; $i < count($team); $i++) {
+            if ($team[$i]->power > $strongest->power) {
+                $strongest = $team[$i];
+            }
+        }
+        return $strongest;
     }
 }

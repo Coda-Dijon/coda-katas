@@ -9,6 +9,12 @@ class AlertThreshold
      */
     public static function countAboveThreshold(array $team, int $threshold): int
     {
-        return 0;
+        $total = 0;
+        for ($i = 0; $i < count($team); $i++) {
+            if ($team[$i]->power > $threshold) {
+                $total++;
+            }
+        }
+        return $total;
     }
 }

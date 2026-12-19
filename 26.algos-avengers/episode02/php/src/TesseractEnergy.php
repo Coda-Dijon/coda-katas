@@ -9,6 +9,10 @@ class TesseractEnergy
      */
     public static function totalTesseractEnergy(array $team): int
     {
-        return 0;
+        $total = 0;
+        for ($i = 0; $i < count($team); $i++) {
+            $total += $team[$i]->power;
+        }
+        return $total;
     }
 }

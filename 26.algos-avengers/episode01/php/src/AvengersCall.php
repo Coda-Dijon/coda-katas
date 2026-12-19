@@ -9,6 +9,9 @@ class AvengersCall
      */
     public static function main(array $argv): void
     {
-        // TODO: pour chaque héros reçu, afficher "<nom> a répondu à l'appel !"
+        // $argv[0] est le nom du script : on commence à 1, comme argv en C
+        for ($i = 1; $i < count($argv); $i++) {
+            echo "{$argv[$i]} a répondu à l'appel !\n";
+        }
     }
 }

@@ -9,6 +9,14 @@ class AveragePower
      */
     public static function averagePower(array $team): float
     {
-        return 0.0;
+        // Sans ce test, la division par 0 lève une DivisionByZeroError
+        if (count($team) === 0) {
+            return 0.0;
+        }
+        $total = 0;
+        for ($i = 0; $i < count($team); $i++) {
+            $total += $team[$i]->power;
+        }
+        return $total / count($team);
     }
 }

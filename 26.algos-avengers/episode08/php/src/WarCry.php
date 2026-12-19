@@ -11,5 +11,8 @@ class WarCry
      */
     public static function toWarCry(string &$name): void
     {
+        for ($i = 0; $i < strlen($name); $i++) {
+            $name[$i] = strtoupper($name[$i]);
+        }
     }
 }

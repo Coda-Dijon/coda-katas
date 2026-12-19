@@ -11,6 +11,15 @@ class PymSequence
      */
     public static function pymSequence(int $n): array
     {
-        return [];
+        $sequence = [];
+        $previous = 0;
+        $current = 1;
+        for ($i = 0; $i < $n; $i++) {
+            $sequence[] = $previous;
+            $next = $previous + $current;
+            $previous = $current;
+            $current = $next;
+        }
+        return $sequence;
     }
 }
