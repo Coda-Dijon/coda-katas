@@ -1,0 +1,51 @@
+26.algos-avengers/episode00/php/src/AvengersAssemble.php
+  s_3f63e357d779e8::t_b70958753a9ddd 9
+26.algos-avengers/episode01/php/src/AvengersCall.php
+  s_3f63e357d779e8::t_5a30e96b479dfc 12-15
+26.algos-avengers/episode02/php/src/TesseractEnergy.php
+  s_3f63e357d779e8::t_eef499868294ab 12-16
+26.algos-avengers/episode02bis/php/src/VisionProtocol.php
+  s_3f63e357d779e8::t_68c1fc37eb6668 9-20
+26.algos-avengers/episode03/php/src/AvengersScanner.php
+  s_3f63e357d779e8::t_e7edcd925878a6 12-17
+26.algos-avengers/episode04/php/src/StrongestAvenger.php
+  s_3f63e357d779e8::t_b42b4099bf24f2 14-23
+26.algos-avengers/episode05/php/src/AveragePower.php
+  s_3f63e357d779e8::t_c53fb9f4102d3a 12-20
+26.algos-avengers/episode06/php/src/AlertThreshold.php
+  s_3f63e357d779e8::t_8c9892199345cf 12-18
+26.algos-avengers/episode07/php/src/AvengersRanking.php
+  s_3f63e357d779e8::t_b6e969287c05c9 14-31
+26.algos-avengers/episode08/php/src/WarCry.php
+  s_3f63e357d779e8::t_cdccc056d2bfcf 14-16
+26.algos-avengers/episode09/php/src/InvertedMessage.php
+  s_3f63e357d779e8::t_3c3f78d5110a0a 14-22
+26.algos-avengers/episode10/php/src/AvengersUniqueness.php
+  s_3f63e357d779e8::t_d81014417b61ca 14-18,21-33
+26.algos-avengers/episode11/php/src/AvengersCensus.php
+  s_3f63e357d779e8::t_9149c3e96b09c3 14-56
+26.algos-avengers/episode12/php/src/PymSequence.php
+  s_3f63e357d779e8::t_7cb3aece5786eb 14-23
+26.algos-avengers/episode13/php/src/LokiCode.php
+  s_3f63e357d779e8::t_fde611110e1054 9-20
+26.algos-avengers/episode14/php/src/RepairStack.php
+  s_3f63e357d779e8::t_af67aaeff93c67 13-14,20-24
+26.algos-avengers/episode15/php/src/DoomMainframe.php
+  s_3f63e357d779e8::t_b486a639a411d3 20-47
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e838985a416fed832009c6e6068c66606f959413",
+  "prompts": {},
+  "sessions": {
+    "s_3f63e357d779e8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "252f8dc0-5406-499d-9368-230b04c233c1",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Yoan Thirion <yoan.thirion@gmail.com>"
+    }
+  }
+}
