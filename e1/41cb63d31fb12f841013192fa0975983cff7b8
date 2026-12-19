@@ -1,0 +1,113 @@
+09.algos-star-wars/episode00/php/composer.json
+  s_3f63e357d779e8::t_4a4df4f2b10633 1-25
+09.algos-star-wars/episode00/php/phpunit.xml
+  s_3f63e357d779e8::t_a4c18bdee11689 1-13
+09.algos-star-wars/episode00/php/src/Jedi.php
+  s_3f63e357d779e8::t_3853d15b8054df 1-12
+09.algos-star-wars/episode00/php/src/MidichlorianCounter.php
+  s_3f63e357d779e8::t_0456a519c742ab 1-65
+09.algos-star-wars/episode00/php/tests/MidichlorianCounterTest.php
+  s_3f63e357d779e8::t_13c7ca906fadea 1-17
+09.algos-star-wars/episode01/php/composer.json
+  s_3f63e357d779e8::t_727d25c030ef4e 1-25
+09.algos-star-wars/episode01/php/phpunit.xml
+  s_3f63e357d779e8::t_adcb6c321c5c15 1-13
+09.algos-star-wars/episode01/php/src/Jedi.php
+  s_3f63e357d779e8::t_e67ab221f3411f 1-16
+09.algos-star-wars/episode01/php/src/SkywalkerPower.php
+  s_3f63e357d779e8::t_e881fa2a6e242c 1-32
+09.algos-star-wars/episode01/php/tests/SkywalkerPowerTest.php
+  s_3f63e357d779e8::t_0c9b63e64b6586 1-17
+09.algos-star-wars/episode02/php/composer.json
+  s_3f63e357d779e8::t_9c26df580934dd 1-25
+09.algos-star-wars/episode02/php/phpunit.xml
+  s_3f63e357d779e8::t_f98e8ae1abcad7 1-13
+09.algos-star-wars/episode02/php/src/Planet.php
+  s_3f63e357d779e8::t_41a5bca0222024 1-15
+09.algos-star-wars/episode02/php/src/PlanetFinder.php
+  s_3f63e357d779e8::t_a312da3320514e 1-31
+09.algos-star-wars/episode02/php/tests/PlanetFinderTest.php
+  s_3f63e357d779e8::t_c36af390cf56cc 1-25
+09.algos-star-wars/episode03/php/composer.json
+  s_3f63e357d779e8::t_756ba13bd38858 1-25
+09.algos-star-wars/episode03/php/phpunit.xml
+  s_3f63e357d779e8::t_4c4cd6c67a14df 1-13
+09.algos-star-wars/episode03/php/src/DroidStack.php
+  s_3f63e357d779e8::t_67934a55593c36 1-20
+09.algos-star-wars/episode03/php/tests/DroidStackTest.php
+  s_3f63e357d779e8::t_8c30deb5cb05db 1-20
+09.algos-star-wars/episode04/php/composer.json
+  s_3f63e357d779e8::t_a638db7ec40e74 1-25
+09.algos-star-wars/episode04/php/phpunit.xml
+  s_3f63e357d779e8::t_28c57a1b864919 1-13
+09.algos-star-wars/episode04/php/src/JediNames.php
+  s_3f63e357d779e8::t_92e3f3ae128f16 1-33
+09.algos-star-wars/episode04/php/tests/JediNamesTest.php
+  s_3f63e357d779e8::t_ec51c91777a376 1-24
+09.algos-star-wars/episode05/php/composer.json
+  s_3f63e357d779e8::t_87709ef9f6d5f6 1-25
+09.algos-star-wars/episode05/php/phpunit.xml
+  s_3f63e357d779e8::t_904cc25ba30db0 1-13
+09.algos-star-wars/episode05/php/src/PlanetCounter.php
+  s_3f63e357d779e8::t_add2aa9d287cec 1-40
+09.algos-star-wars/episode05/php/tests/PlanetCounterTest.php
+  s_3f63e357d779e8::t_3eda692ce5862c 1-32
+09.algos-star-wars/episode06/php/composer.json
+  s_3f63e357d779e8::t_898b2f91e5fb77 1-25
+09.algos-star-wars/episode06/php/phpunit.xml
+  s_3f63e357d779e8::t_d9f9ac30d791b4 1-13
+09.algos-star-wars/episode06/php/src/CloneSequence.php
+  s_3f63e357d779e8::t_a1a1de15bc0ee8 1-46
+09.algos-star-wars/episode06/php/tests/CloneSequenceTest.php
+  s_3f63e357d779e8::t_ed9960a2bae31c 1-27
+09.algos-star-wars/episode07/php/composer.json
+  s_3f63e357d779e8::t_fd3f7abb3b0713 1-25
+09.algos-star-wars/episode07/php/phpunit.xml
+  s_3f63e357d779e8::t_a580fb3694ad35 1-13
+09.algos-star-wars/episode07/php/src/SithCode.php
+  s_3f63e357d779e8::t_c5f6b5392c3043 1-24
+09.algos-star-wars/episode07/php/tests/SithCodeTest.php
+  s_3f63e357d779e8::t_5d9410ca8cb0fd 1-29
+09.algos-star-wars/episode08/php/composer.json
+  s_3f63e357d779e8::t_ff9cf511b6c42e 1-25
+09.algos-star-wars/episode08/php/phpunit.xml
+  s_3f63e357d779e8::t_9aa818fe58d170 1-13
+09.algos-star-wars/episode08/php/src/DroidTransmission.php
+  s_3f63e357d779e8::t_92cbbf75034c2d 1-46
+09.algos-star-wars/episode08/php/tests/DroidTransmissionTest.php
+  s_3f63e357d779e8::t_caab120fbb8163 1-33
+09.algos-star-wars/episode09/php/composer.json
+  s_3f63e357d779e8::t_08857cb5ed5051 1-25
+09.algos-star-wars/episode09/php/phpunit.xml
+  s_3f63e357d779e8::t_aa808445cf431e 1-13
+09.algos-star-wars/episode09/php/src/HolocronSystem.php
+  s_3f63e357d779e8::t_c466b5e6b19842 1-63
+09.algos-star-wars/episode09/php/tests/HolocronSystemTest.php
+  s_3f63e357d779e8::t_3f4130bdd2ee93 1-45
+09.algos-star-wars/episode09/php/tests/hqs
+  s_3f63e357d779e8::t_40e790b39b2cbe 1-5000
+09.algos-star-wars/episode10/php/composer.json
+  s_3f63e357d779e8::t_d269bb550cdc37 1-25
+09.algos-star-wars/episode10/php/phpunit.xml
+  s_3f63e357d779e8::t_301b405507c735 1-13
+09.algos-star-wars/episode10/php/src/HyperSpaceNetwork.php
+  s_3f63e357d779e8::t_0077dbe3147340 1-37
+09.algos-star-wars/episode10/php/tests/HyperSpaceNetworkTest.php
+  s_3f63e357d779e8::t_e22611d1ad9712 1-46
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e141cb63d31fb12f841013192fa0975983cff7b8",
+  "prompts": {},
+  "sessions": {
+    "s_3f63e357d779e8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "252f8dc0-5406-499d-9368-230b04c233c1",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Yoan Thirion <yoan.thirion@gmail.com>"
+    }
+  }
+}
