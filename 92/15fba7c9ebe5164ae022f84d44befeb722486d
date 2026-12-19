@@ -1,0 +1,684 @@
+.gitignore
+  h_0a88d9aba8622a 56-63
+09.algos-star-wars/README.md
+  h_0a88d9aba8622a 15-25
+09.algos-star-wars/episode00/README.md
+  h_0a88d9aba8622a 18-34
+09.algos-star-wars/episode00/php/composer.json
+  h_0a88d9aba8622a 1-25
+09.algos-star-wars/episode00/php/phpunit.xml
+  h_0a88d9aba8622a 1-13
+09.algos-star-wars/episode00/php/src/Jedi.php
+  h_0a88d9aba8622a 1-12
+09.algos-star-wars/episode00/php/src/MidichlorianCounter.php
+  h_0a88d9aba8622a 1-15
+09.algos-star-wars/episode00/php/tests/MidichlorianCounterTest.php
+  h_0a88d9aba8622a 1-17
+09.algos-star-wars/episode01/README.md
+  h_0a88d9aba8622a 21-37
+09.algos-star-wars/episode01/php/composer.json
+  h_0a88d9aba8622a 1-25
+09.algos-star-wars/episode01/php/phpunit.xml
+  h_0a88d9aba8622a 1-13
+09.algos-star-wars/episode01/php/src/Jedi.php
+  h_0a88d9aba8622a 1-16
+09.algos-star-wars/episode01/php/src/SkywalkerPower.php
+  h_0a88d9aba8622a 1-12
+09.algos-star-wars/episode01/php/tests/SkywalkerPowerTest.php
+  h_0a88d9aba8622a 1-17
+09.algos-star-wars/episode02/README.md
+  h_0a88d9aba8622a 14-29
+09.algos-star-wars/episode02/php/composer.json
+  h_0a88d9aba8622a 1-25
+09.algos-star-wars/episode02/php/phpunit.xml
+  h_0a88d9aba8622a 1-13
+09.algos-star-wars/episode02/php/src/Planet.php
+  h_0a88d9aba8622a 1-15
+09.algos-star-wars/episode02/php/src/PlanetFinder.php
+  h_0a88d9aba8622a 1-12
+09.algos-star-wars/episode02/php/tests/PlanetFinderTest.php
+  h_0a88d9aba8622a 1-25
+09.algos-star-wars/episode03/README.md
+  h_0a88d9aba8622a 17-34
+09.algos-star-wars/episode03/php/composer.json
+  h_0a88d9aba8622a 1-25
+09.algos-star-wars/episode03/php/phpunit.xml
+  h_0a88d9aba8622a 1-13
+09.algos-star-wars/episode03/php/src/DroidStack.php
+  h_0a88d9aba8622a 1-17
+09.algos-star-wars/episode03/php/tests/DroidStackTest.php
+  h_0a88d9aba8622a 1-20
+09.algos-star-wars/episode04/README.md
+  h_0a88d9aba8622a 10-26
+09.algos-star-wars/episode04/php/composer.json
+  h_0a88d9aba8622a 1-25
+09.algos-star-wars/episode04/php/phpunit.xml
+  h_0a88d9aba8622a 1-13
+09.algos-star-wars/episode04/php/src/JediNames.php
+  h_0a88d9aba8622a 1-16
+09.algos-star-wars/episode04/php/tests/JediNamesTest.php
+  h_0a88d9aba8622a 1-24
+09.algos-star-wars/episode05/README.md
+  h_0a88d9aba8622a 9-27
+09.algos-star-wars/episode05/php/composer.json
+  h_0a88d9aba8622a 1-25
+09.algos-star-wars/episode05/php/phpunit.xml
+  h_0a88d9aba8622a 1-13
+09.algos-star-wars/episode05/php/src/PlanetCounter.php
+  h_0a88d9aba8622a 1-16
+09.algos-star-wars/episode05/php/tests/PlanetCounterTest.php
+  h_0a88d9aba8622a 1-32
+09.algos-star-wars/episode06/README.md
+  h_0a88d9aba8622a 14-28
+09.algos-star-wars/episode06/php/composer.json
+  h_0a88d9aba8622a 1-25
+09.algos-star-wars/episode06/php/phpunit.xml
+  h_0a88d9aba8622a 1-13
+09.algos-star-wars/episode06/php/src/CloneSequence.php
+  h_0a88d9aba8622a 1-15
+09.algos-star-wars/episode06/php/tests/CloneSequenceTest.php
+  h_0a88d9aba8622a 1-27
+09.algos-star-wars/episode07/README.md
+  h_0a88d9aba8622a 12-28
+09.algos-star-wars/episode07/php/composer.json
+  h_0a88d9aba8622a 1-25
+09.algos-star-wars/episode07/php/phpunit.xml
+  h_0a88d9aba8622a 1-13
+09.algos-star-wars/episode07/php/src/SithCode.php
+  h_0a88d9aba8622a 1-12
+09.algos-star-wars/episode07/php/tests/SithCodeTest.php
+  h_0a88d9aba8622a 1-29
+09.algos-star-wars/episode08/README.md
+  h_0a88d9aba8622a 27-43
+09.algos-star-wars/episode08/php/composer.json
+  h_0a88d9aba8622a 1-25
+09.algos-star-wars/episode08/php/phpunit.xml
+  h_0a88d9aba8622a 1-13
+09.algos-star-wars/episode08/php/src/DroidTransmission.php
+  h_0a88d9aba8622a 1-12
+09.algos-star-wars/episode08/php/tests/DroidTransmissionTest.php
+  h_0a88d9aba8622a 1-33
+09.algos-star-wars/episode09/README.md
+  h_0a88d9aba8622a 177-196
+09.algos-star-wars/episode09/php/composer.json
+  h_0a88d9aba8622a 1-25
+09.algos-star-wars/episode09/php/phpunit.xml
+  h_0a88d9aba8622a 1-13
+09.algos-star-wars/episode09/php/src/HolocronSystem.php
+  h_0a88d9aba8622a 1-29
+09.algos-star-wars/episode09/php/tests/HolocronSystemTest.php
+  h_0a88d9aba8622a 1-45
+09.algos-star-wars/episode09/php/tests/hqs
+  h_0a88d9aba8622a 1-5000
+09.algos-star-wars/episode10/README.md
+  h_0a88d9aba8622a 26-44
+09.algos-star-wars/episode10/php/composer.json
+  h_0a88d9aba8622a 1-25
+09.algos-star-wars/episode10/php/phpunit.xml
+  h_0a88d9aba8622a 1-13
+09.algos-star-wars/episode10/php/src/HyperSpaceNetwork.php
+  h_0a88d9aba8622a 1-15
+09.algos-star-wars/episode10/php/tests/HyperSpaceNetworkTest.php
+  h_0a88d9aba8622a 1-46
+26.algos-avengers/README.md
+  h_0a88d9aba8622a 7-8
+26.algos-avengers/episode00/README.md
+  h_0a88d9aba8622a 25-33,35-83
+26.algos-avengers/episode00/c/Makefile
+  h_0a88d9aba8622a 1-19
+26.algos-avengers/episode00/java/pom.xml
+  h_0a88d9aba8622a 1-57
+26.algos-avengers/episode00/java/src/main/java/avengers/AvengersAssemble.java
+  h_0a88d9aba8622a 1-7
+26.algos-avengers/episode00/java/src/test/java/avengers/AvengersAssembleTest.java
+  h_0a88d9aba8622a 1-30
+26.algos-avengers/episode00/php/composer.json
+  h_0a88d9aba8622a 1-25
+26.algos-avengers/episode00/php/main.php
+  h_0a88d9aba8622a 1-7
+26.algos-avengers/episode00/php/phpunit.xml
+  h_0a88d9aba8622a 1-13
+26.algos-avengers/episode00/php/src/AvengersAssemble.php
+  h_0a88d9aba8622a 1-11
+26.algos-avengers/episode00/php/tests/AvengersAssembleTest.php
+  h_0a88d9aba8622a 1-20
+26.algos-avengers/episode01/README.md
+  h_0a88d9aba8622a 34-42,53-89
+26.algos-avengers/episode01/c/Makefile
+  h_0a88d9aba8622a 1-19
+26.algos-avengers/episode01/java/pom.xml
+  h_0a88d9aba8622a 1-57
+26.algos-avengers/episode01/java/src/main/java/avengers/AvengersCall.java
+  h_0a88d9aba8622a 1-7
+26.algos-avengers/episode01/java/src/test/java/avengers/AvengersCallTest.java
+  h_0a88d9aba8622a 1-39
+26.algos-avengers/episode01/php/composer.json
+  h_0a88d9aba8622a 1-25
+26.algos-avengers/episode01/php/main.php
+  h_0a88d9aba8622a 1-8
+26.algos-avengers/episode01/php/phpunit.xml
+  h_0a88d9aba8622a 1-13
+26.algos-avengers/episode01/php/src/AvengersCall.php
+  h_0a88d9aba8622a 1-14
+26.algos-avengers/episode01/php/tests/AvengersCallTest.php
+  h_0a88d9aba8622a 1-29
+26.algos-avengers/episode02/README.md
+  h_0a88d9aba8622a 14-66
+26.algos-avengers/episode02/c/Makefile
+  h_0a88d9aba8622a 1-28
+26.algos-avengers/episode02/java/pom.xml
+  h_0a88d9aba8622a 1-57
+26.algos-avengers/episode02/java/src/main/java/avengers/Avenger.java
+  h_0a88d9aba8622a 1-4
+26.algos-avengers/episode02/java/src/main/java/avengers/Main.java
+  h_0a88d9aba8622a 1-12
+26.algos-avengers/episode02/java/src/main/java/avengers/TesseractEnergy.java
+  h_0a88d9aba8622a 1-7
+26.algos-avengers/episode02/java/src/test/java/avengers/TesseractEnergyTest.java
+  h_0a88d9aba8622a 1-27
+26.algos-avengers/episode02/php/composer.json
+  h_0a88d9aba8622a 1-25
+26.algos-avengers/episode02/php/main.php
+  h_0a88d9aba8622a 1-13
+26.algos-avengers/episode02/php/phpunit.xml
+  h_0a88d9aba8622a 1-13
+26.algos-avengers/episode02/php/src/Avenger.php
+  h_0a88d9aba8622a 1-12
+26.algos-avengers/episode02/php/src/TesseractEnergy.php
+  h_0a88d9aba8622a 1-14
+26.algos-avengers/episode02/php/tests/TesseractEnergyTest.php
+  h_0a88d9aba8622a 1-20
+26.algos-avengers/episode02bis/README.md
+  h_0a88d9aba8622a 25-65
+26.algos-avengers/episode02bis/c/Makefile
+  h_0a88d9aba8622a 1-28
+26.algos-avengers/episode02bis/java/pom.xml
+  h_0a88d9aba8622a 1-57
+26.algos-avengers/episode02bis/java/src/main/java/avengers/Main.java
+  h_0a88d9aba8622a 1-15
+26.algos-avengers/episode02bis/java/src/main/java/avengers/VisionProtocol.java
+  h_0a88d9aba8622a 1-7
+26.algos-avengers/episode02bis/java/src/test/java/avengers/VisionProtocolTest.java
+  h_0a88d9aba8622a 1-38
+26.algos-avengers/episode02bis/php/composer.json
+  h_0a88d9aba8622a 1-25
+26.algos-avengers/episode02bis/php/main.php
+  h_0a88d9aba8622a 1-15
+26.algos-avengers/episode02bis/php/phpunit.xml
+  h_0a88d9aba8622a 1-13
+26.algos-avengers/episode02bis/php/src/VisionProtocol.php
+  h_0a88d9aba8622a 1-11
+26.algos-avengers/episode02bis/php/tests/VisionProtocolTest.php
+  h_0a88d9aba8622a 1-29
+26.algos-avengers/episode03/README.md
+  h_0a88d9aba8622a 15-67
+26.algos-avengers/episode03/c/Makefile
+  h_0a88d9aba8622a 1-28
+26.algos-avengers/episode03/java/pom.xml
+  h_0a88d9aba8622a 1-57
+26.algos-avengers/episode03/java/src/main/java/avengers/Avenger.java
+  h_0a88d9aba8622a 1-4
+26.algos-avengers/episode03/java/src/main/java/avengers/AvengersScanner.java
+  h_0a88d9aba8622a 1-7
+26.algos-avengers/episode03/java/src/main/java/avengers/Main.java
+  h_0a88d9aba8622a 1-13
+26.algos-avengers/episode03/java/src/test/java/avengers/AvengersScannerTest.java
+  h_0a88d9aba8622a 1-47
+26.algos-avengers/episode03/php/composer.json
+  h_0a88d9aba8622a 1-25
+26.algos-avengers/episode03/php/main.php
+  h_0a88d9aba8622a 1-14
+26.algos-avengers/episode03/php/phpunit.xml
+  h_0a88d9aba8622a 1-13
+26.algos-avengers/episode03/php/src/Avenger.php
+  h_0a88d9aba8622a 1-12
+26.algos-avengers/episode03/php/src/AvengersScanner.php
+  h_0a88d9aba8622a 1-14
+26.algos-avengers/episode03/php/tests/AvengersScannerTest.php
+  h_0a88d9aba8622a 1-39
+26.algos-avengers/episode04/README.md
+  h_0a88d9aba8622a 15-69
+26.algos-avengers/episode04/c/Makefile
+  h_0a88d9aba8622a 1-28
+26.algos-avengers/episode04/java/pom.xml
+  h_0a88d9aba8622a 1-57
+26.algos-avengers/episode04/java/src/main/java/avengers/Avenger.java
+  h_0a88d9aba8622a 1-4
+26.algos-avengers/episode04/java/src/main/java/avengers/Main.java
+  h_0a88d9aba8622a 1-16
+26.algos-avengers/episode04/java/src/main/java/avengers/StrongestAvenger.java
+  h_0a88d9aba8622a 1-8
+26.algos-avengers/episode04/java/src/test/java/avengers/StrongestAvengerTest.java
+  h_0a88d9aba8622a 1-43
+26.algos-avengers/episode04/php/composer.json
+  h_0a88d9aba8622a 1-25
+26.algos-avengers/episode04/php/main.php
+  h_0a88d9aba8622a 1-17
+26.algos-avengers/episode04/php/phpunit.xml
+  h_0a88d9aba8622a 1-13
+26.algos-avengers/episode04/php/src/Avenger.php
+  h_0a88d9aba8622a 1-12
+26.algos-avengers/episode04/php/src/StrongestAvenger.php
+  h_0a88d9aba8622a 1-16
+26.algos-avengers/episode04/php/tests/StrongestAvengerTest.php
+  h_0a88d9aba8622a 1-38
+26.algos-avengers/episode05/README.md
+  h_0a88d9aba8622a 14-66
+26.algos-avengers/episode05/c/Makefile
+  h_0a88d9aba8622a 1-28
+26.algos-avengers/episode05/java/pom.xml
+  h_0a88d9aba8622a 1-57
+26.algos-avengers/episode05/java/src/main/java/avengers/Avenger.java
+  h_0a88d9aba8622a 1-4
+26.algos-avengers/episode05/java/src/main/java/avengers/AveragePower.java
+  h_0a88d9aba8622a 1-7
+26.algos-avengers/episode05/java/src/main/java/avengers/Main.java
+  h_0a88d9aba8622a 1-15
+26.algos-avengers/episode05/java/src/test/java/avengers/AveragePowerTest.java
+  h_0a88d9aba8622a 1-39
+26.algos-avengers/episode05/php/composer.json
+  h_0a88d9aba8622a 1-25
+26.algos-avengers/episode05/php/main.php
+  h_0a88d9aba8622a 1-14
+26.algos-avengers/episode05/php/phpunit.xml
+  h_0a88d9aba8622a 1-13
+26.algos-avengers/episode05/php/src/Avenger.php
+  h_0a88d9aba8622a 1-12
+26.algos-avengers/episode05/php/src/AveragePower.php
+  h_0a88d9aba8622a 1-14
+26.algos-avengers/episode05/php/tests/AveragePowerTest.php
+  h_0a88d9aba8622a 1-30
+26.algos-avengers/episode06/README.md
+  h_0a88d9aba8622a 15-63
+26.algos-avengers/episode06/c/Makefile
+  h_0a88d9aba8622a 1-28
+26.algos-avengers/episode06/java/pom.xml
+  h_0a88d9aba8622a 1-57
+26.algos-avengers/episode06/java/src/main/java/avengers/AlertThreshold.java
+  h_0a88d9aba8622a 1-7
+26.algos-avengers/episode06/java/src/main/java/avengers/Avenger.java
+  h_0a88d9aba8622a 1-4
+26.algos-avengers/episode06/java/src/main/java/avengers/Main.java
+  h_0a88d9aba8622a 1-13
+26.algos-avengers/episode06/java/src/test/java/avengers/AlertThresholdTest.java
+  h_0a88d9aba8622a 1-40
+26.algos-avengers/episode06/php/composer.json
+  h_0a88d9aba8622a 1-25
+26.algos-avengers/episode06/php/main.php
+  h_0a88d9aba8622a 1-14
+26.algos-avengers/episode06/php/phpunit.xml
+  h_0a88d9aba8622a 1-13
+26.algos-avengers/episode06/php/src/AlertThreshold.php
+  h_0a88d9aba8622a 1-14
+26.algos-avengers/episode06/php/src/Avenger.php
+  h_0a88d9aba8622a 1-12
+26.algos-avengers/episode06/php/tests/AlertThresholdTest.php
+  h_0a88d9aba8622a 1-33
+26.algos-avengers/episode07/README.md
+  h_0a88d9aba8622a 25-100
+26.algos-avengers/episode07/c/Makefile
+  h_0a88d9aba8622a 1-28
+26.algos-avengers/episode07/java/pom.xml
+  h_0a88d9aba8622a 1-57
+26.algos-avengers/episode07/java/src/main/java/avengers/Avenger.java
+  h_0a88d9aba8622a 1-4
+26.algos-avengers/episode07/java/src/main/java/avengers/AvengersRanking.java
+  h_0a88d9aba8622a 1-7
+26.algos-avengers/episode07/java/src/main/java/avengers/Main.java
+  h_0a88d9aba8622a 1-17
+26.algos-avengers/episode07/java/src/test/java/avengers/AvengersRankingTest.java
+  h_0a88d9aba8622a 1-50
+26.algos-avengers/episode07/php/composer.json
+  h_0a88d9aba8622a 1-25
+26.algos-avengers/episode07/php/main.php
+  h_0a88d9aba8622a 1-18
+26.algos-avengers/episode07/php/phpunit.xml
+  h_0a88d9aba8622a 1-13
+26.algos-avengers/episode07/php/src/Avenger.php
+  h_0a88d9aba8622a 1-12
+26.algos-avengers/episode07/php/src/AvengersRanking.php
+  h_0a88d9aba8622a 1-15
+26.algos-avengers/episode07/php/tests/AvengersRankingTest.php
+  h_0a88d9aba8622a 1-52
+26.algos-avengers/episode08/README.md
+  h_0a88d9aba8622a 24-80
+26.algos-avengers/episode08/c/Makefile
+  h_0a88d9aba8622a 1-28
+26.algos-avengers/episode08/java/pom.xml
+  h_0a88d9aba8622a 1-57
+26.algos-avengers/episode08/java/src/main/java/avengers/Main.java
+  h_0a88d9aba8622a 1-10
+26.algos-avengers/episode08/java/src/main/java/avengers/WarCry.java
+  h_0a88d9aba8622a 1-7
+26.algos-avengers/episode08/java/src/test/java/avengers/WarCryTest.java
+  h_0a88d9aba8622a 1-35
+26.algos-avengers/episode08/php/composer.json
+  h_0a88d9aba8622a 1-25
+26.algos-avengers/episode08/php/main.php
+  h_0a88d9aba8622a 1-10
+26.algos-avengers/episode08/php/phpunit.xml
+  h_0a88d9aba8622a 1-13
+26.algos-avengers/episode08/php/src/WarCry.php
+  h_0a88d9aba8622a 1-15
+26.algos-avengers/episode08/php/tests/WarCryTest.php
+  h_0a88d9aba8622a 1-27
+26.algos-avengers/episode09/README.md
+  h_0a88d9aba8622a 17-73
+26.algos-avengers/episode09/c/Makefile
+  h_0a88d9aba8622a 1-28
+26.algos-avengers/episode09/java/pom.xml
+  h_0a88d9aba8622a 1-57
+26.algos-avengers/episode09/java/src/main/java/avengers/InvertedMessage.java
+  h_0a88d9aba8622a 1-7
+26.algos-avengers/episode09/java/src/main/java/avengers/Main.java
+  h_0a88d9aba8622a 1-10
+26.algos-avengers/episode09/java/src/test/java/avengers/InvertedMessageTest.java
+  h_0a88d9aba8622a 1-35
+26.algos-avengers/episode09/php/composer.json
+  h_0a88d9aba8622a 1-25
+26.algos-avengers/episode09/php/main.php
+  h_0a88d9aba8622a 1-10
+26.algos-avengers/episode09/php/phpunit.xml
+  h_0a88d9aba8622a 1-13
+26.algos-avengers/episode09/php/src/InvertedMessage.php
+  h_0a88d9aba8622a 1-15
+26.algos-avengers/episode09/php/tests/InvertedMessageTest.php
+  h_0a88d9aba8622a 1-27
+26.algos-avengers/episode10/README.md
+  h_0a88d9aba8622a 21-77
+26.algos-avengers/episode10/c/Makefile
+  h_0a88d9aba8622a 1-28
+26.algos-avengers/episode10/java/pom.xml
+  h_0a88d9aba8622a 1-57
+26.algos-avengers/episode10/java/src/main/java/avengers/AvengersUniqueness.java
+  h_0a88d9aba8622a 1-11
+26.algos-avengers/episode10/java/src/main/java/avengers/Main.java
+  h_0a88d9aba8622a 1-15
+26.algos-avengers/episode10/java/src/test/java/avengers/AvengersUniquenessTest.java
+  h_0a88d9aba8622a 1-33
+26.algos-avengers/episode10/php/composer.json
+  h_0a88d9aba8622a 1-25
+26.algos-avengers/episode10/php/main.php
+  h_0a88d9aba8622a 1-13
+26.algos-avengers/episode10/php/phpunit.xml
+  h_0a88d9aba8622a 1-13
+26.algos-avengers/episode10/php/src/AvengersUniqueness.php
+  h_0a88d9aba8622a 1-16
+26.algos-avengers/episode10/php/tests/AvengersUniquenessTest.php
+  h_0a88d9aba8622a 1-25
+26.algos-avengers/episode11/README.md
+  h_0a88d9aba8622a 16-76
+26.algos-avengers/episode11/c/Makefile
+  h_0a88d9aba8622a 1-28
+26.algos-avengers/episode11/java/pom.xml
+  h_0a88d9aba8622a 1-57
+26.algos-avengers/episode11/java/src/main/java/avengers/AvengersCensus.java
+  h_0a88d9aba8622a 1-11
+26.algos-avengers/episode11/java/src/main/java/avengers/HeroCount.java
+  h_0a88d9aba8622a 1-5
+26.algos-avengers/episode11/java/src/main/java/avengers/Main.java
+  h_0a88d9aba8622a 1-15
+26.algos-avengers/episode11/java/src/test/java/avengers/AvengersCensusTest.java
+  h_0a88d9aba8622a 1-30
+26.algos-avengers/episode11/php/composer.json
+  h_0a88d9aba8622a 1-25
+26.algos-avengers/episode11/php/main.php
+  h_0a88d9aba8622a 1-13
+26.algos-avengers/episode11/php/phpunit.xml
+  h_0a88d9aba8622a 1-13
+26.algos-avengers/episode11/php/src/AvengersCensus.php
+  h_0a88d9aba8622a 1-16
+26.algos-avengers/episode11/php/src/HeroCount.php
+  h_0a88d9aba8622a 1-13
+26.algos-avengers/episode11/php/tests/AvengersCensusTest.php
+  h_0a88d9aba8622a 1-24
+26.algos-avengers/episode12/README.md
+  h_0a88d9aba8622a 14-70
+26.algos-avengers/episode12/c/Makefile
+  h_0a88d9aba8622a 1-28
+26.algos-avengers/episode12/java/pom.xml
+  h_0a88d9aba8622a 1-57
+26.algos-avengers/episode12/java/src/main/java/avengers/Main.java
+  h_0a88d9aba8622a 1-12
+26.algos-avengers/episode12/java/src/main/java/avengers/PymSequence.java
+  h_0a88d9aba8622a 1-8
+26.algos-avengers/episode12/java/src/test/java/avengers/PymSequenceTest.java
+  h_0a88d9aba8622a 1-27
+26.algos-avengers/episode12/php/composer.json
+  h_0a88d9aba8622a 1-25
+26.algos-avengers/episode12/php/main.php
+  h_0a88d9aba8622a 1-12
+26.algos-avengers/episode12/php/phpunit.xml
+  h_0a88d9aba8622a 1-13
+26.algos-avengers/episode12/php/src/PymSequence.php
+  h_0a88d9aba8622a 1-16
+26.algos-avengers/episode12/php/tests/PymSequenceTest.php
+  h_0a88d9aba8622a 1-19
+26.algos-avengers/episode13/README.md
+  h_0a88d9aba8622a 20-72
+26.algos-avengers/episode13/c/Makefile
+  h_0a88d9aba8622a 1-28
+26.algos-avengers/episode13/java/pom.xml
+  h_0a88d9aba8622a 1-57
+26.algos-avengers/episode13/java/src/main/java/avengers/LokiCode.java
+  h_0a88d9aba8622a 1-7
+26.algos-avengers/episode13/java/src/main/java/avengers/Main.java
+  h_0a88d9aba8622a 1-8
+26.algos-avengers/episode13/java/src/test/java/avengers/LokiCodeTest.java
+  h_0a88d9aba8622a 1-32
+26.algos-avengers/episode13/php/composer.json
+  h_0a88d9aba8622a 1-25
+26.algos-avengers/episode13/php/main.php
+  h_0a88d9aba8622a 1-8
+26.algos-avengers/episode13/php/phpunit.xml
+  h_0a88d9aba8622a 1-13
+26.algos-avengers/episode13/php/src/LokiCode.php
+  h_0a88d9aba8622a 1-11
+26.algos-avengers/episode13/php/tests/LokiCodeTest.php
+  h_0a88d9aba8622a 1-23
+26.algos-avengers/episode14/README.md
+  h_0a88d9aba8622a 30-94
+26.algos-avengers/episode14/c/Makefile
+  h_0a88d9aba8622a 1-28
+26.algos-avengers/episode14/java/pom.xml
+  h_0a88d9aba8622a 1-57
+26.algos-avengers/episode14/java/src/main/java/avengers/Main.java
+  h_0a88d9aba8622a 1-13
+26.algos-avengers/episode14/java/src/main/java/avengers/RepairStack.java
+  h_0a88d9aba8622a 1-16
+26.algos-avengers/episode14/java/src/test/java/avengers/RepairStackTest.java
+  h_0a88d9aba8622a 1-37
+26.algos-avengers/episode14/php/composer.json
+  h_0a88d9aba8622a 1-25
+26.algos-avengers/episode14/php/main.php
+  h_0a88d9aba8622a 1-13
+26.algos-avengers/episode14/php/phpunit.xml
+  h_0a88d9aba8622a 1-13
+26.algos-avengers/episode14/php/src/RepairStack.php
+  h_0a88d9aba8622a 1-20
+26.algos-avengers/episode14/php/tests/RepairStackTest.php
+  h_0a88d9aba8622a 1-30
+26.algos-avengers/episode15/README.md
+  h_0a88d9aba8622a 21-77
+26.algos-avengers/episode15/c/Makefile
+  h_0a88d9aba8622a 1-28
+26.algos-avengers/episode15/java/pom.xml
+  h_0a88d9aba8622a 1-57
+26.algos-avengers/episode15/java/src/main/java/avengers/CrackResult.java
+  h_0a88d9aba8622a 1-6
+26.algos-avengers/episode15/java/src/main/java/avengers/DoomHash.java
+  h_0a88d9aba8622a 1-42
+26.algos-avengers/episode15/java/src/main/java/avengers/DoomMainframe.java
+  h_0a88d9aba8622a 1-18
+26.algos-avengers/episode15/java/src/main/java/avengers/Main.java
+  h_0a88d9aba8622a 1-15
+26.algos-avengers/episode15/java/src/test/java/avengers/DoomMainframeTest.java
+  h_0a88d9aba8622a 1-31
+26.algos-avengers/episode15/php/composer.json
+  h_0a88d9aba8622a 1-25
+26.algos-avengers/episode15/php/main.php
+  h_0a88d9aba8622a 1-15
+26.algos-avengers/episode15/php/phpunit.xml
+  h_0a88d9aba8622a 1-13
+26.algos-avengers/episode15/php/src/CrackResult.php
+  h_0a88d9aba8622a 1-14
+26.algos-avengers/episode15/php/src/DoomHash.php
+  h_0a88d9aba8622a 1-53
+26.algos-avengers/episode15/php/src/DoomMainframe.php
+  h_0a88d9aba8622a 1-22
+26.algos-avengers/episode15/php/tests/DoomMainframeTest.php
+  h_0a88d9aba8622a 1-25
+27.doom-fire/README.md
+  h_0a88d9aba8622a 1-152
+27.doom-fire/src/typescript/index.html
+  h_0a88d9aba8622a 1-60
+27.doom-fire/src/typescript/package-lock.json
+  h_0a88d9aba8622a 1-1455
+27.doom-fire/src/typescript/package.json
+  h_0a88d9aba8622a 1-17
+27.doom-fire/src/typescript/src/dice.ts
+  h_0a88d9aba8622a 1-5
+27.doom-fire/src/typescript/src/fire.ts
+  h_0a88d9aba8622a 1-35
+27.doom-fire/src/typescript/src/main.ts
+  h_0a88d9aba8622a 1-242
+27.doom-fire/src/typescript/src/palette.ts
+  h_0a88d9aba8622a 1-43
+27.doom-fire/src/typescript/style.css
+  h_0a88d9aba8622a 1-183
+27.doom-fire/src/typescript/tests/fire.test.ts
+  h_0a88d9aba8622a 1-42
+27.doom-fire/src/typescript/tsconfig.json
+  h_0a88d9aba8622a 1-14
+27.doom-fire/src/typescript/vitest.config.ts
+  h_0a88d9aba8622a 1-7
+28.zombie-farm/README.md
+  h_0a88d9aba8622a 1-151
+28.zombie-farm/src/c#/ZombieFarm.Tests/JsonParserTests.cs
+  h_0a88d9aba8622a 1-58
+28.zombie-farm/src/c#/ZombieFarm.Tests/JsonSerializerTests.cs
+  h_0a88d9aba8622a 1-99
+28.zombie-farm/src/c#/ZombieFarm.Tests/Models/BodyPart.cs
+  h_0a88d9aba8622a 1-7
+28.zombie-farm/src/c#/ZombieFarm.Tests/Models/Brain.cs
+  h_0a88d9aba8622a 1-7
+28.zombie-farm/src/c#/ZombieFarm.Tests/Models/Coffin.cs
+  h_0a88d9aba8622a 1-4
+28.zombie-farm/src/c#/ZombieFarm.Tests/Models/Necromancer.cs
+  h_0a88d9aba8622a 1-10
+28.zombie-farm/src/c#/ZombieFarm.Tests/Models/Zombie.cs
+  h_0a88d9aba8622a 1-20
+28.zombie-farm/src/c#/ZombieFarm.Tests/ZombieFarm.Tests.csproj
+  h_0a88d9aba8622a 1-25
+28.zombie-farm/src/c#/ZombieFarm.sln
+  h_0a88d9aba8622a 1-48
+28.zombie-farm/src/c#/ZombieFarm/Json/JsonIgnoreAttribute.cs
+  h_0a88d9aba8622a 1-5
+28.zombie-farm/src/c#/ZombieFarm/Json/JsonMappingException.cs
+  h_0a88d9aba8622a 1-5
+28.zombie-farm/src/c#/ZombieFarm/Json/JsonNameAttribute.cs
+  h_0a88d9aba8622a 1-8
+28.zombie-farm/src/c#/ZombieFarm/Json/JsonParser.cs
+  h_0a88d9aba8622a 1-65
+28.zombie-farm/src/c#/ZombieFarm/Json/JsonSerializer.cs
+  h_0a88d9aba8622a 1-12
+28.zombie-farm/src/c#/ZombieFarm/ZombieFarm.csproj
+  h_0a88d9aba8622a 1-10
+28.zombie-farm/src/java/pom.xml
+  h_0a88d9aba8622a 1-48
+28.zombie-farm/src/java/src/main/java/com/zombiefarm/json/JsonIgnore.java
+  h_0a88d9aba8622a 1-12
+28.zombie-farm/src/java/src/main/java/com/zombiefarm/json/JsonMappingException.java
+  h_0a88d9aba8622a 1-12
+28.zombie-farm/src/java/src/main/java/com/zombiefarm/json/JsonName.java
+  h_0a88d9aba8622a 1-13
+28.zombie-farm/src/java/src/main/java/com/zombiefarm/json/JsonParser.java
+  h_0a88d9aba8622a 1-183
+28.zombie-farm/src/java/src/main/java/com/zombiefarm/json/JsonSerializer.java
+  h_0a88d9aba8622a 1-13
+28.zombie-farm/src/java/src/test/java/com/zombiefarm/json/JsonParserTest.java
+  h_0a88d9aba8622a 1-56
+28.zombie-farm/src/java/src/test/java/com/zombiefarm/json/JsonSerializerTest.java
+  h_0a88d9aba8622a 1-143
+28.zombie-farm/src/java/src/test/java/com/zombiefarm/models/BodyPart.java
+  h_0a88d9aba8622a 1-14
+28.zombie-farm/src/java/src/test/java/com/zombiefarm/models/Brain.java
+  h_0a88d9aba8622a 1-14
+28.zombie-farm/src/java/src/test/java/com/zombiefarm/models/Coffin.java
+  h_0a88d9aba8622a 1-5
+28.zombie-farm/src/java/src/test/java/com/zombiefarm/models/Necromancer.java
+  h_0a88d9aba8622a 1-19
+28.zombie-farm/src/java/src/test/java/com/zombiefarm/models/Zombie.java
+  h_0a88d9aba8622a 1-45
+28.zombie-farm/src/php/composer.json
+  h_0a88d9aba8622a 1-21
+28.zombie-farm/src/php/phpunit.xml
+  h_0a88d9aba8622a 1-14
+28.zombie-farm/src/php/src/Json/JsonIgnore.php
+  h_0a88d9aba8622a 1-11
+28.zombie-farm/src/php/src/Json/JsonMappingException.php
+  h_0a88d9aba8622a 1-10
+28.zombie-farm/src/php/src/Json/JsonName.php
+  h_0a88d9aba8622a 1-14
+28.zombie-farm/src/php/src/Json/JsonParser.php
+  h_0a88d9aba8622a 1-20
+28.zombie-farm/src/php/src/Json/JsonSerializer.php
+  h_0a88d9aba8622a 1-27
+28.zombie-farm/src/php/src/Json/ListOf.php
+  h_0a88d9aba8622a 1-16
+28.zombie-farm/src/php/tests/JsonSerializerTest.php
+  h_0a88d9aba8622a 1-54
+28.zombie-farm/src/php/tests/Models/BodyPart.php
+  h_0a88d9aba8622a 1-12
+28.zombie-farm/src/php/tests/Models/Brain.php
+  h_0a88d9aba8622a 1-12
+28.zombie-farm/src/php/tests/Models/Coffin.php
+  h_0a88d9aba8622a 1-8
+28.zombie-farm/src/php/tests/Models/Necromancer.php
+  h_0a88d9aba8622a 1-16
+28.zombie-farm/src/php/tests/Models/Zombie.php
+  h_0a88d9aba8622a 1-31
+28.zombie-farm/src/typescript/package-lock.json
+  h_0a88d9aba8622a 1-1461
+28.zombie-farm/src/typescript/package.json
+  h_0a88d9aba8622a 1-15
+28.zombie-farm/src/typescript/src/annotations.ts
+  h_0a88d9aba8622a 1-40
+28.zombie-farm/src/typescript/src/jsonMappingException.ts
+  h_0a88d9aba8622a 1-7
+28.zombie-farm/src/typescript/src/jsonParser.ts
+  h_0a88d9aba8622a 1-15
+28.zombie-farm/src/typescript/src/jsonSerializer.ts
+  h_0a88d9aba8622a 1-14
+28.zombie-farm/src/typescript/tests/annotations.test.ts
+  h_0a88d9aba8622a 1-27
+28.zombie-farm/src/typescript/tests/jsonSerializer.test.ts
+  h_0a88d9aba8622a 1-60
+28.zombie-farm/src/typescript/tests/models/bodyPart.ts
+  h_0a88d9aba8622a 1-4
+28.zombie-farm/src/typescript/tests/models/brain.ts
+  h_0a88d9aba8622a 1-6
+28.zombie-farm/src/typescript/tests/models/coffin.ts
+  h_0a88d9aba8622a 1-2
+28.zombie-farm/src/typescript/tests/models/necromancer.ts
+  h_0a88d9aba8622a 1-7
+28.zombie-farm/src/typescript/tests/models/zombie.ts
+  h_0a88d9aba8622a 1-19
+28.zombie-farm/src/typescript/tsconfig.json
+  h_0a88d9aba8622a 1-14
+28.zombie-farm/src/typescript/vitest.config.ts
+  h_0a88d9aba8622a 1-7
+README.md
+  h_0a88d9aba8622a 36,49
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9215fba7c9ebe5164ae022f84d44befeb722486d",
+  "prompts": {},
+  "humans": {
+    "h_0a88d9aba8622a": {
+      "author": "Yoan Thirion <yoan.thirion@gmail.com>"
+    }
+  }
+}
