@@ -12,3 +12,14 @@
 - [Episode 8 : La Transmission Droïde](episode08/README.md)
 - [Episode 9 : Le système Holocron](episode09/README.md)
 - [Episode 10 : Les Routes de l'Hyperespace](episode10/README.md)
+
+### Langages
+
+Chaque épisode existe en plusieurs langages, avec les mêmes tests :
+
+| Langage    | Dossier | Lancer les tests                                                                 |
+|------------|---------|----------------------------------------------------------------------------------|
+| TypeScript | `ts/`   | `npm install` puis `npm test` depuis `09.algos-star-wars` (tests avec Vitest)    |
+| Java       | `java/` | `mvn test` depuis `episodeXX/java` (tests avec JUnit et AssertJ)                 |
+| C          | `c/`    | `cmake -B build && cmake --build build` depuis `episodeXX/c` (épisodes 0 à 7)    |
+| PHP        | `php/`  | `composer install` puis `composer test` depuis `episodeXX/php` (Pest, PHP 8.3+) |

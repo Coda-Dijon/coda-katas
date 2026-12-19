@@ -12,3 +12,17 @@ export function cloneSequence(n: number): number[] {
     return [];
 }
 ```
+
+### Version PHP
+
+```php
+public static function cloneSequence(int $n): array
+```
+
+#### Lancer les tests
+
+```bash
+cd episode06/php
+composer install   # une seule fois : installe Pest (le framework de tests)
+composer test      # exécute les tests unitaires
+```

@@ -17,3 +17,56 @@ Ta mission : écrire `is_palindrome` en utilisant la récursivité, en ignorant 
 ```c
 bool is_palindrome(const char *text);
 ```
+
+### Compiler et exécuter
+
+```bash
+cd episode13/c
+cmake -B build
+cmake --build build
+./build/bin/lokiCode
+./build/bin/lokiCode_tests
+```
+
+Ou avec `make` :
+
+```bash
+cd episode13/c
+make        # compile le programme et les tests
+make run    # exécute le programme
+make test   # exécute les tests unitaires
+make clean  # supprime les binaires
+```
+
+### Version Java
+
+Couper le premier et le dernier caractère d'une `String` crée une nouvelle chaîne à chaque appel. Plus simple : une méthode récursive privée qui travaille sur deux indices, `left` et `right`, qui se rapprochent à chaque appel. `text.charAt(i)` donne un caractère, `Character.toLowerCase` le met en minuscule.
+
+```java
+public static boolean isPalindrome(String text)
+```
+
+#### Compiler et exécuter
+
+```bash
+cd episode13/java
+mvn test                  # exécute les tests unitaires
+mvn -q compile exec:java  # exécute le programme
+```
+
+### Version PHP
+
+Couper le premier et le dernier caractère d'une chaîne (`substr`) crée une nouvelle chaîne à chaque appel. Plus simple : une méthode récursive privée qui travaille sur deux indices, `$left` et `$right`, qui se rapprochent à chaque appel. `$text[$i]` donne un caractère, `strtolower` le met en minuscule.
+
+```php
+public static function isPalindrome(string $text): bool
+```
+
+#### Lancer les tests
+
+```bash
+cd episode13/php
+composer install   # une seule fois : installe Pest (le framework de tests)
+composer test      # exécute les tests unitaires
+php main.php       # exécute le programme
+```

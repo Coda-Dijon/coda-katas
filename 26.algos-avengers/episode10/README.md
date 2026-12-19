@@ -18,3 +18,60 @@ Ta mission : écrire dans `out` les noms de `names` sans doublon, **en conservan
 ```c
 int unique_avenger_names(const char **names, int count, const char **out);
 ```
+
+### Compiler et exécuter
+
+```bash
+cd episode10/c
+cmake -B build
+cmake --build build
+./build/bin/avengersUniqueness
+./build/bin/avengersUniqueness_tests
+```
+
+Ou avec `make` :
+
+```bash
+cd episode10/c
+make        # compile le programme et les tests
+make run    # exécute le programme
+make test   # exécute les tests unitaires
+make clean  # supprime les binaires
+```
+
+### Version Java
+
+**En Java, une méthode peut retourner une liste.** Plus besoin de l'astuce du tableau `out` : on crée une `ArrayList`, qui grandit toute seule à chaque `add`, et on la retourne.
+
+Interdit : `Set`, `stream().distinct()` et `list.contains(...)`. Écris la recherche toi-même (souviens-toi de l'épisode 3, et de `equals`).
+
+```java
+public static List<String> uniqueAvengerNames(String[] names)
+```
+
+#### Compiler et exécuter
+
+```bash
+cd episode10/java
+mvn test                  # exécute les tests unitaires
+mvn -q compile exec:java  # exécute le programme
+```
+
+### Version PHP
+
+**En PHP, une méthode peut retourner un tableau.** Plus besoin de l'astuce du tableau `out` : on part d'un tableau vide, `$unique[] = $name;` ajoute un élément à la fin, et on le retourne.
+
+Interdit : `array_unique`, `in_array`, `array_search` et `array_flip`. Écris la recherche toi-même (souviens-toi de l'épisode 3, et de `===`).
+
+```php
+public static function uniqueAvengerNames(array $names): array
+```
+
+#### Lancer les tests
+
+```bash
+cd episode10/php
+composer install   # une seule fois : installe Pest (le framework de tests)
+composer test      # exécute les tests unitaires
+php main.php       # exécute le programme
+```

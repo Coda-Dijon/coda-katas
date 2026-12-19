@@ -33,6 +33,7 @@ Sur ce repository, nous centralisons des code katas à destination de nos étudi
 - [Diamond Kata (PBT)](18.diamond-kata/README.md)
 - [Algorithme de Luhn](11.luhn/README.md)
 - [Watermarking de texte](12.watermarking/README.md)
+- [DOOM Fire](27.doom-fire/README.md)
 
 ## Refactoring
 - [Gilded Rose](13.gilded-rose/README.md)
@@ -45,6 +46,7 @@ Sur ce repository, nous centralisons des code katas à destination de nos étudi
 - [DDoS Guard](21.ddos-guard-kata/README.md)
 
 ## Avancé
+- [L'Élevage de Zombies - Réflexion & sérialisation JSON](28.zombie-farm/README.md)
 - [Pizzeria du Coin - Inversion de Dépendance & IoC](19.pizzeria-ioc-kata/README.md)
 - [Météo Express - Circuit Breaker & Résilience](20.weather-resilience-kata/README.md)
 - [Refactoring du Bouchonnois](17.refactoring-du-bouchonnois/README.md)

@@ -175,3 +175,22 @@ export function decimalToHqs(decimal: number): string {
 - `-7` → `"⚪⚫"`
 
 Que la Force soit avec toi ! 🌟
+
+### Version PHP
+
+Piège spécifique à PHP : une chaîne PHP est une suite d'**octets**, pas de caractères. `⚫`, `⚪` et `⭐` prennent chacun 3 octets en UTF-8 : `strlen('⭐')` vaut `3` et `'⭐⭐'[0]` ne renvoie qu'un morceau du symbole. Utilise `mb_str_split($hqs)` pour obtenir un tableau de vrais caractères.
+
+Le fichier de mesures est fourni dans `php/tests/hqs`.
+
+```php
+public static function hqsToDecimal(string $hqs): int
+public static function calculateForceAverage(array $measurements): float
+```
+
+#### Lancer les tests
+
+```bash
+cd episode09/php
+composer install   # une seule fois : installe Pest (le framework de tests)
+composer test      # exécute les tests unitaires
+```

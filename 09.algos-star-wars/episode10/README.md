@@ -24,3 +24,21 @@ export function canReach(
     return false;
 }
 ```
+
+### Version PHP
+
+Le réseau est un tableau associatif : `$network['Coruscant']` donne la liste des planètes voisines. Attention, une planète inconnue n'a pas de clé : `$network['Unknown']` déclenche un warning, `$network['Unknown'] ?? []` renvoie un tableau vide.
+
+Piège spécifique à PHP : les tableaux sont passés **par copie** aux fonctions. Si tu gardes la liste des planètes déjà visitées dans un tableau partagé entre les appels récursifs, passe-le par référence (`array &$visited`).
+
+```php
+public static function canReach(array $network, string $start, string $destination): bool
+```
+
+#### Lancer les tests
+
+```bash
+cd episode10/php
+composer install   # une seule fois : installe Pest (le framework de tests)
+composer test      # exécute les tests unitaires
+```

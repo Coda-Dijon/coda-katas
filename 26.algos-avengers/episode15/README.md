@@ -18,3 +18,60 @@ Ta mission : compléter `crack_doom_password`. Pour chaque longueur de suffixe d
 ```c
 CrackResult crack_doom_password(const char *prefix, int max_suffix_length);
 ```
+
+### Compiler et exécuter
+
+```bash
+cd episode15/c
+cmake -B build
+cmake --build build
+./build/bin/doomMainframe
+./build/bin/doomMainframe_tests
+```
+
+Ou avec `make` :
+
+```bash
+cd episode15/c
+make        # compile le programme et les tests
+make run    # exécute le programme
+make test   # exécute les tests unitaires
+make clean  # supprime les binaires
+```
+
+### Version Java
+
+`DoomHash` (fourni) contient `doomHash`, `matchesDoomRules` et `DOOM_PASSWORD_HASH`. Java n'a pas d'entier non signé : le hash est un `int`, mais les bits calculés sont exactement les mêmes qu'en C.
+
+Le compteur en base `k` se représente bien avec un `int[] digits` (un "chiffre" par caractère du suffixe), et un `StringBuilder` permet de construire chaque candidat.
+
+```java
+public static CrackResult crackDoomPassword(String prefix, int maxSuffixLength)
+```
+
+#### Compiler et exécuter
+
+```bash
+cd episode15/java
+mvn test                  # exécute les tests unitaires
+mvn -q compile exec:java  # exécute le programme
+```
+
+### Version PHP
+
+`DoomHash` (fourni) contient `doomHash`, `matchesDoomRules` et `DOOM_PASSWORD_HASH`. Un `int` PHP fait 64 bits : le hash est ramené sur 32 bits avec `& 0xFFFFFFFF`, ce qui donne exactement les mêmes bits qu'en C.
+
+Une chaîne se construit par concaténation (`$prefix . $suffix`), `self::ALPHABET[$i]` donne le `i`-ème caractère de l'alphabet, et `intdiv` fait une division entière (utile pour compter en base `k`).
+
+```php
+public static function crackDoomPassword(string $prefix, int $maxSuffixLength): CrackResult
+```
+
+#### Lancer les tests
+
+```bash
+cd episode15/php
+composer install   # une seule fois : installe Pest (le framework de tests)
+composer test      # exécute les tests unitaires
+php main.php       # exécute le programme
+```
