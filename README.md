@@ -51,6 +51,9 @@ Sur ce repository, nous centralisons des code katas à destination de nos étudi
 - [Météo Express - Circuit Breaker & Résilience](20.weather-resilience-kata/README.md)
 - [Refactoring du Bouchonnois](17.refactoring-du-bouchonnois/README.md)
 
+## Apprendre un langage
+- [C# 101](https://github.com/Coda-Dijon/csharp-101)
+
 ## Autres sources
 - [Calendrier de l'Avent Coda - 2025](https://coda-dijon.github.io/advent-2025/)
 - [Advent Of Craft](https://github.com/advent-of-craft)
